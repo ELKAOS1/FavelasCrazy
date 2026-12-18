@@ -1,6 +1,7 @@
 fx_version "cerulean"
 game "gta5"
 
+this_is_a_map "yes"
 
 files {
     "stream/caixa.ytyp",
@@ -9,8 +10,6 @@ files {
 
 data_file "DLC_ITYP_REQUEST" "stream/caixa.ytyp"
 data_file "DLC_ITYP_REQUEST" "stream/caixadagua.ytyp"
-
-
 data_file "DLC_ITYP_REQUEST" "stream/favelas2/*.ytyp"
 data_file "DLC_ITYP_REQUEST" "stream/favelas2/rua_origami_rdshop_01.ytyp"
 data_file "DLC_ITYP_REQUEST" "stream/favelas2/prop-tendarelikiashop.ytyp"
