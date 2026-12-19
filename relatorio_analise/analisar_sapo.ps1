@@ -161,6 +161,13 @@ foreach ($record in $keepYtyp.Values) {
 }
 $usedYtypRows | Sort-Object RuntimeYtyp | Export-Csv -NoTypeInformation -Encoding UTF8 (Join-Path $outDir "sapo_ytyp_usados.csv")
 
+$matchedYmapArchetypes = @{}
+foreach ($record in $ytypRecords) {
+    foreach ($hit in $record.DirectHits) { $matchedYmapArchetypes[$hit] = $true }
+}
+$missingYmapArchetypes = @($usedArchetypes.Keys | Where-Object { !$matchedYmapArchetypes.ContainsKey($_) } | Sort-Object)
+$missingYmapArchetypes | Set-Content -Encoding UTF8 (Join-Path $outDir "sapo_archetypes_sem_ytyp.txt")
+
 # 3) Indexa os assets reais por nome e por hash JOAAT do nome do arquivo.
 $extensions = @(".ydr", ".ydd", ".yft", ".ytd", ".ybn", ".ycd")
 $assetIndex = @{}
@@ -173,7 +180,7 @@ foreach ($file in $assetFiles) {
     $ext = $file.Extension.ToLowerInvariant()
     $stem = $file.BaseName.ToLowerInvariant()
     $hash = (Get-JoaatHash $stem).ToLowerInvariant()
-    foreach ($key in @($stem, $hash) | Select-Object -Unique) {
+    foreach ($key in (@($stem, $hash) | Select-Object -Unique)) {
         if (!$assetIndex[$ext].ContainsKey($key)) {
             $assetIndex[$ext][$key] = New-Object System.Collections.ArrayList
         }
@@ -289,6 +296,7 @@ $lines.Add("Validacao JOAAT: OK ($testHash)")
 $lines.Add("Mapas XML analisados: $($mapSummary.Count)")
 $lines.Add("Placements Sapo: $allSapoPlacements")
 $lines.Add("Archetypes unicos nos mapas: $allArchetypes")
+$lines.Add("Archetypes sem definicao encontrada nos YTYPs exportados: $($missingYmapArchetypes.Count)")
 $lines.Add("YTYPs XML exportados analisados: $($ytypXmlFiles.Count)")
 $lines.Add("YTYPs com archetype usado diretamente: $ytypDirect")
 $lines.Add("YTYPs preservados incluindo dependencias: $($keepYtyp.Count)")
@@ -318,6 +326,7 @@ Write-Host "ANALISE CONCLUIDA" -ForegroundColor Green
 Write-Host "YMAP archetypes unicos: $allArchetypes"
 Write-Host "YTYPs com correspondencia: $ytypDirect"
 Write-Host "YTYPs preservados: $($keepYtyp.Count)"
+Write-Host "Archetypes sem YTYP correspondente: $($missingYmapArchetypes.Count)"
 Write-Host "Assets a manter: $($usedAssetRows.Count)"
 Write-Host ("Assets candidatos a revisao: {0} ({1} MB)" -f $assetCandidates.Count,[math]::Round($candidateAssetBytes/1000000,2))
 Write-Host "Relatorio: relatorio_analise/sapo_relatorio.txt"
