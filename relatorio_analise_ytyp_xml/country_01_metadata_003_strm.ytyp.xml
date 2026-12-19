@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="46268416" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.423153" y="-1.343117" z="-0.852985" />
+   <bbMax x="0.392418" y="1.369148" z="0.910544" />
+   <bsCentre x="-0.01536751" y="0.01301551" z="0.02877951" />
+   <bsRadius value="1.6682" />
+   <hdTextureDist value="50" />
+   <name>hash_2DE3826C</name>
+   <textureDictionary>hash_75FE42D6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hash_2DE3826C</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>hash_2DE3826C</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_18534E04</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="46268416" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.882041" y="-1.361076" z="-0.768791" />
+   <bbMax x="0.882049" y="1.360863" z="0.768789" />
+   <bsCentre x="4.05E-06" y="-0.00010645" z="-1.01E-06" />
+   <bsRadius value="1.794792" />
+   <hdTextureDist value="50" />
+   <name>hash_8EE4E06B</name>
+   <textureDictionary>hash_75FE42D6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hash_8EE4E06B</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>hash_8EE4E06B</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_ED7FF85E</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="46268416" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.423153" y="-1.343117" z="-0.852985" />
+   <bbMax x="0.392418" y="1.369148" z="0.910544" />
+   <bsCentre x="-0.01536751" y="0.01301551" z="0.02877951" />
+   <bsRadius value="1.6682" />
+   <hdTextureDist value="50" />
+   <name>hash_B94434C9</name>
+   <textureDictionary>hash_C43A81D6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hash_B94434C9</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>hash_B94434C9</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_18534E04</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="46268416" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.882041" y="-1.361076" z="-0.768791" />
+   <bbMax x="0.882049" y="1.360863" z="0.768789" />
+   <bsCentre x="4.05E-06" y="-0.00010645" z="-1.01E-06" />
+   <bsRadius value="1.794792" />
+   <hdTextureDist value="50" />
+   <name>hash_2FAF9C41</name>
+   <textureDictionary>hash_C43A81D6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hash_2FAF9C41</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>hash_2FAF9C41</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_ED7FF85E</settings>
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>country_01_metadata_003_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

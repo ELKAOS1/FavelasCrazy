@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.595703" y="-4.776367" z="-24.1274414" />
+   <bbMax x="4.595703" y="4.776367" z="24.1274414" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="25.0213432" />
+   <hdTextureDist value="100" />
+   <name>cs1_10_tower05</name>
+   <textureDictionary>cs1_10_tower05</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_DF8FFAFF</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A6603B9A</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>cs1_10_tower05</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

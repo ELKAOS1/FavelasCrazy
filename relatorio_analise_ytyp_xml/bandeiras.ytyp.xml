@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="583139328" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.21" y="-3.266173" z="-0.979346" />
+   <bbMax x="0.2" y="0.400872" z="1.079345" />
+   <bsCentre x="-0.005" y="-1.43265" z="0.04999954" />
+   <bsRadius value="2.112672" />
+   <hdTextureDist value="5" />
+   <name>hash_C43A81D6</name>
+   <textureDictionary>prop_flags</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hash_C43A81D6</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>hash_C43A81D6</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_7D0AFD75</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="583139328" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.21" y="-3.266173" z="-0.979346" />
+   <bbMax x="0.2" y="0.400872" z="1.079345" />
+   <bsCentre x="-0.005" y="-1.43265" z="0.04999954" />
+   <bsRadius value="2.112672" />
+   <hdTextureDist value="5" />
+   <name>hash_3410E181</name>
+   <textureDictionary>prop_flags</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hash_3410E181</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>hash_3410E181</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_7D0AFD75</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="583139328" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.21" y="-3.266173" z="-0.979346" />
+   <bbMax x="0.2" y="0.400872" z="1.079345" />
+   <bsCentre x="-0.005" y="-1.43265" z="0.04999954" />
+   <bsRadius value="2.112672" />
+   <hdTextureDist value="5" />
+   <name>hash_300FD97F</name>
+   <textureDictionary>prop_flags</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hash_300FD97F</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>hash_300FD97F</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_7D0AFD75</settings>
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>hash_A2343DDA</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

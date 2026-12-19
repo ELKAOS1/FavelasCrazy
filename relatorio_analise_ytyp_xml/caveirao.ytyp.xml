@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="111.255" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.92399" y="-7.03126" z="-1.77798" />
+   <bbMax x="1.92399" y="7.03126" z="1.77798" />
+   <bsCentre x="0" y="-9.5E-07" z="0" />
+   <bsRadius value="7.50343" />
+   <hdTextureDist value="83.4414" />
+   <name>hash_A45C701D</name>
+   <textureDictionary>hash_A31AD3C1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A45C701D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A45C701D</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="125.452" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.92399" y="-16.7642" z="-1.77798" />
+   <bbMax x="1.92399" y="16.7642" z="1.77798" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="16.9677" />
+   <hdTextureDist value="94.0887" />
+   <name>hash_7CD2172E</name>
+   <textureDictionary>hash_A31AD3C1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7CD2172E</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_7CD2172E</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_91FC2E24</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

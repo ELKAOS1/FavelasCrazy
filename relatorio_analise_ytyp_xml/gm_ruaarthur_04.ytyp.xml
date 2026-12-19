@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="318.699" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.5058" y="-149.865" z="-8.55893" />
+   <bbMax x="191.16" y="45.4245" z="41.5624" />
+   <bsCentre x="85.8269" y="-52.2202" z="16.5017" />
+   <bsRadius value="145.8" />
+   <hdTextureDist value="239.024" />
+   <name>hash_AD86DEA6</name>
+   <textureDictionary>hash_AD86DEA6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_AD86DEA6</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_AD86DEA6</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_AD86DEA6</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

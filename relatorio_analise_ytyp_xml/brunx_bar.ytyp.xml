@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="123.121" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.94648" y="-9.291" z="-9.38732" />
+   <bbMax x="7.94648" y="9.291" z="9.38732" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="15.414" />
+   <hdTextureDist value="92.3407" />
+   <name>hash_CAFF1969</name>
+   <textureDictionary>hash_CAFF1969</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_CAFF1969</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_CAFF1969</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_CAFF1969</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

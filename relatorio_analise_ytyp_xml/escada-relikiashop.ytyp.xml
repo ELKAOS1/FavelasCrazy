@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.367645" y="-0.339829" z="-4.083294" />
+   <bbMax x="-0.153427" y="0.346436" z="2.097215" />
+   <bsCentre x="-0.260536" y="0.0033035" z="-0.9930396" />
+   <bsRadius value="3.111091" />
+   <hdTextureDist value="46" />
+   <name>hash_A2905B9B</name>
+   <textureDictionary>hash_A2905B9B</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A2905B9B</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A2905B9B</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>hash_A2905B9B</name>
+     <offsetPosition x="0.2512166" y="-0.2168127" z="1.399933" />
+     <bottom x="-0.3318339" y="0.00370389" z="-3.850067" />
+     <top x="-0.3318339" y="0.00370389" z="1.399933" />
+     <normal x="-1" y="-3.6E-07" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name />
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

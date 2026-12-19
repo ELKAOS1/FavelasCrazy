@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="115.952" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.37963" y="-6.60785" z="-2.67424" />
+   <bbMax x="7.67536" y="6.24334" z="2.75253" />
+   <bsCentre x="-0.352132" y="-0.182259" z="0.0391434" />
+   <bsRadius value="10.6344" />
+   <hdTextureDist value="86.9638" />
+   <name>hash_FF428DAF</name>
+   <textureDictionary>cs3_08_hookies</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_BE068D80</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_FF428DAF</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_FF428DAF</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

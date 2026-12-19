@@ -1,0 +1,3078 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.16393" y="-2.33128" z="-5.09372" />
+   <bbMax x="6.16393" y="2.33128" z="5.09372" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="832916" />
+   <hdTextureDist value="84.3703" />
+   <name>hash_468C4223</name>
+   <textureDictionary>hash_468C4223</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_468C4223</assetName>
+   <extensions />
+  </Item>
+  <Item type="CMloArchetypeDef">
+   <lodDist value="1200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.16393" y="-2.33128" z="-5.09372" />
+   <bbMax x="6.16393" y="2.33128" z="5.09372" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="8.32916" />
+   <hdTextureDist value="1000" />
+   <name>hash_C08B4928</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_C08B4928</physicsDictionary>
+   <assetType>ASSET_TYPE_ASSETLESS</assetType>
+   <assetName>hash_C08B4928</assetName>
+   <extensions />
+   <mloFlags value="0" />
+   <entities>
+    <Item type="CEntityDef">
+     <archetypeName>hash_468C4223</archetypeName>
+     <flags value="1572864" />
+     <guid value="0" />
+     <position x="0" y="0" z="0" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="200" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_pris_door_03</archetypeName>
+     <flags value="1572872" />
+     <guid value="0" />
+     <position x="0.9210867" y="0.902797163" z="-4.06179047" />
+     <rotation x="0" y="0" z="-0.706961" w="-0.707252562" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="200" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_pris_door_03</archetypeName>
+     <flags value="1572872" />
+     <guid value="0" />
+     <position x="0.6965507" y="0.764115453" z="0.3421631" />
+     <rotation x="0" y="0" z="0.7071069" w="-0.7071069" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="200" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_tre_sofa_mess_c</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.5722456" y="1.90352678" z="-5.05724335" />
+     <rotation x="0" y="0" z="-0.0003783852" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>xs_prop_x18_tool_cabinet_01c</archetypeName>
+     <flags value="4194336" />
+     <guid value="832377353" />
+     <position x="0.6711982" y="-1.17432511" z="-3.28775787" />
+     <rotation x="0" y="0" z="0.708330154" w="0.7058813" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_tre_wardrobe</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.5057891" y="-1.548203" z="2.373367" />
+     <rotation x="0" y="0" z="0.7216065" w="0.6923034" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_ff_counter_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.4860798" y="-1.169029" z="-5.046867" />
+     <rotation x="0" y="0" z="0.714397" w="0.6997407" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_lime_jar</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.6029145" y="-0.4243099" z="-3.922157" />
+     <rotation x="0" y="0" z="-0.9278312" w="-0.3730005" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_mknifeblock</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.5440812" y="-1.605489" z="-4.137314" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_kettle_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.5975451" y="-1.868575" z="-4.081696" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_micro_04</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.5822499" y="-1.195593" z="-4.073028" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_knife</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.2943367" y="-0.9262678" z="-4.125542" />
+     <rotation x="0" y="0" z="-0.4939299" w="-0.8695018" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_mug_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.3291399" y="-1.872768" z="-4.079414" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_plate_03</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.2388468" y="-1.579614" z="-4.13089" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_plate_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.5872465" y="-1.353894" z="-3.247902" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_mug_03</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.4482398" y="-0.9379757" z="-3.186844" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_mug_04</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.5772548" y="-1.036691" z="-3.186844" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_mug_04</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.5695437" y="-0.7915022" z="-3.186844" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_utensil</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.84797" y="-0.5114559" z="-3.340813" />
+     <rotation x="0" y="0" z="0.7083301" w="0.7058813" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_fa_grater</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.6133894" y="-0.6621257" z="-4.033943" />
+     <rotation x="0" y="0" z="-0.9278312" w="-0.3730005" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_fa_chopbrd</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.3241833" y="-0.5657566" z="-4.132957" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_foodjarb</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.6560338" y="-1.501137" z="-2.912537" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_foodjara</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.5726259" y="-1.158222" z="-2.912537" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_foodjarc</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.6438717" y="-0.8441671" z="-2.912537" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_fan_floor_01a</archetypeName>
+     <flags value="4194336" />
+     <guid value="832377353" />
+     <position x="-5.642579" y="0.150393724" z="-0.7945099" />
+     <rotation x="0" y="0" z="0.6094568" w="-0.7928193" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_table_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.60853" y="-1.140386" z="-0.7892456" />
+     <rotation x="0" y="0" z="0.7144631" w="0.6996733" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_med_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.83086061" y="-1.88604617" z="0.133377075" />
+     <rotation x="0" y="0" z="0.3073699" w="-0.9515901" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_bucket_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.276801378" y="-0.394458055" z="-0.795822144" />
+     <rotation x="0" y="0" z="0.8796419" w="0.4756365" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_dry_02a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.33366966" y="2.31864119" z="-0.392303467" />
+     <rotation x="0" y="0" z="0.9652256" w="-0.26141867" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_drying_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.77514362" y="-0.392824173" z="1.86294556" />
+     <rotation x="0" y="0" z="0.7144631" w="0.6996733" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_drying_02a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.879527" y="-1.01951289" z="1.87438965" />
+     <rotation x="0" y="0" z="0.7144631" w="0.6996733" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.636436" y="-1.791263" z="-0.7884216" />
+     <rotation x="0" y="0" z="-0.7058812" w="0.7083301" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>ba_dlc_ba_int2_weedstuff01</archetypeName>
+     <flags value="4194336" />
+     <guid value="832377353" />
+     <position x="0.123919249" y="-1.27444172" z="-0.392044067" />
+     <rotation x="0" y="0" z="-0.711606264" w="-0.702578545" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.634839" y="-1.337271" z="-0.7884216" />
+     <rotation x="0" y="0" z="-0.7058812" w="0.7083301" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.633266" y="-0.8779522" z="-0.7884216" />
+     <rotation x="0" y="0" z="-0.7058812" w="0.7083301" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.632448" y="-0.662623167" z="-0.788421631" />
+     <rotation x="0" y="0" z="-0.7058812" w="0.7083301" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.635584" y="-1.546363" z="-0.6680145" />
+     <rotation x="0" y="0" z="-0.7058812" w="0.7083301" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.633937" y="-1.06028" z="-0.6680145" />
+     <rotation x="0" y="0" z="-0.7058812" w="0.7083301" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.632584" y="-0.6818544" z="-0.6680145" />
+     <rotation x="0" y="0" z="-0.7058812" w="0.7083301" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.634154" y="-1.129807" z="-0.5444641" />
+     <rotation x="0" y="0" z="-0.7058812" w="0.7083301" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ret_fh_kitchtable</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.422674" y="-1.647711" z="-4.553612" />
+     <rotation x="0" y="0" z="-0.9999985" w="0.00173157" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_chair_07</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.188909" y="-1.652007" z="-5.051453" />
+     <rotation x="0" y="0" z="-0.9999985" w="0.00173157" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_chair_07</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-3.640712" y="-1.643532" z="-5.051453" />
+     <rotation x="0" y="0" z="0.8941604" w="-0.4477467" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_chair_07</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.014941" y="-1.341688" z="-5.056305" />
+     <rotation x="0" y="0" z="-0.01045793" w="-0.9999454" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_chair_07</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.813602" y="-1.387743" z="-5.056305" />
+     <rotation x="0" y="0" z="-0.01045793" w="-0.9999454" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_old_wood_chair</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.379083" y="1.531163" z="-4.671204" />
+     <rotation x="0" y="0" z="0.1719427" w="-0.985107" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ret_ml_fridge02</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.691792" y="-1.707853" z="-5.051422" />
+     <rotation x="0" y="0" z="0.832929" w="-0.5533801" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ret_ml_fridge02_dr</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-6.019375" y="-1.35174" z="-4.439919" />
+     <rotation x="-0.04188379" y="-0.03188168" z="0.7229261" w="-0.6889174" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_41_rubbermat</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.407307" y="0.4555262" z="-5.05352" />
+     <rotation x="0" y="0" z="-0.9999985" w="0.00173159" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ilev_trev_pictureframebroken</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.56889" y="2.332158" z="-3.787857" />
+     <rotation x="0" y="0" z="0.00173154" w="0.9999985" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_watercooler</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.786575" y="2.125768" z="-5.052986" />
+     <rotation x="0" y="0" z="0.01045802" w="0.9999454" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_water_bottle_dark</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.188755" y="-1.612508" z="-4.546265" />
+     <rotation x="0" y="0" z="-0.9999985" w="0.00173157" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>p_amb_lap_top_02</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="4.380184" y="-1.842533" z="-4.348526" />
+     <rotation x="0" y="0" z="0.9999454" w="-0.01045804" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>p_car_keys_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="4.489679" y="-1.461224" z="-4.31855" />
+     <rotation x="0" y="0" z="-0.03316894" w="0.9994498" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>p_planning_board_04</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="2.38455272" y="-0.201255083" z="-3.2926712" />
+     <rotation x="0" y="0" z="-0.7058812" w="0.7083301" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_acc_guitar_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.297354" y="1.767325" z="-4.099449" />
+     <rotation x="-0.2444952" y="0.1718291" z="0.2100363" w="-0.9309036" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_rub_couch03</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="5.612647" y="1.503768" z="-5.045647" />
+     <rotation x="0" y="0" z="0.3023568" w="0.9531949" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_gar_door_01</archetypeName>
+     <flags value="4194336" />
+     <guid value="832377353" />
+     <position x="4.179189" y="-2.05555058" z="-3.70858" />
+     <rotation x="0" y="0" z="0.999972939" w="0.00736838672" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_bin_11a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.241805" y="-1.757191" z="-5.053276" />
+     <rotation x="0" y="0" z="0.9310508" w="0.3648897" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_folder_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="4.051039" y="-1.882052" z="-4.295532" />
+     <rotation x="0" y="0" z="0.7419851" w="-0.6704164" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>ba_prop_weed_bigbag_open_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="4.943353" y="-1.743851" z="-4.32943" />
+     <rotation x="0" y="0" z="0.9402834" w="0.3403925" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_off_chair_04</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="4.3870883" y="-1.375185" z="-5.010849" />
+     <rotation x="0" y="0" z="0.2266378" w="0.9739791" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_paper_box_05</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="3.727758" y="-1.702233" z="-4.161072" />
+     <rotation x="0" y="0" z="-0.00173162" w="-0.9999985" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_fbibombplant</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="5.554775" y="-1.612047" z="-5.050453" />
+     <rotation x="0" y="0" z="0.9998765" w="0.01572114" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>p_cs_locker_01_s</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="5.81829834" y="-0.8346338" z="-4.956108" />
+     <rotation x="0" y="0" z="0.7144629" w="0.6996733" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>p_cs_locker_01_s</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="5.82926035" y="-0.308732271" z="-4.956108" />
+     <rotation x="0" y="0" z="0.7144629" w="0.6996733" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>p_cs_locker_01_s</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="5.84042358" y="0.219463348" z="-4.956108" />
+     <rotation x="0" y="0" z="0.7144629" w="0.6996733" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_protest_table_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="2.786076" y="0.2681645" z="-4.605614" />
+     <rotation x="0" y="0" z="0.7083301" w="0.7058814" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ret_fh_ashtray</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="3.034733" y="0.4248896" z="-4.306267" />
+     <rotation x="0" y="0" z="0.7083301" w="0.7058814" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_int_02_bottles_circle_table</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="3.126285" y="0.6238253" z="-4.326126" />
+     <rotation x="0" y="0" z="0.9997012" w="0.02444593" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_weed_block_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="2.976586" y="-0.310014" z="-4.282028" />
+     <rotation x="0" y="0" z="0.7083301" w="0.7058814" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_weed_block_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="3.14697" y="-0.3105909" z="-4.282028" />
+     <rotation x="0" y="0" z="0.7083301" w="0.7058814" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_weed_block_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="3.029466" y="-0.3101878" z="-4.201195" />
+     <rotation x="0" y="0" z="0.9515901" w="0.3073698" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_coke_scale_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="2.64872" y="-0.04270547" z="-4.282028" />
+     <rotation x="0" y="0" z="0.9360644" w="-0.3518287" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ilev_gangsafe</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="2.65517235" y="-1.15508676" z="-4.289612" />
+     <rotation x="0" y="0" z="0.9933743" w="-0.1149234" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ilev_gangsafedoor</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="2.64583278" y="-1.1950897" z="-4.289612" />
+     <rotation x="0" y="0" z="0.9933743" w="-0.1149234" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>hei_heist_rubbermat</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="4.562622" y="-0.08920312" z="-5.063789" />
+     <rotation x="0" y="0" z="0.6996732" w="-0.7144631" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_cash_case_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="2.826667" y="0.7620809" z="-4.281311" />
+     <rotation x="0" y="0" z="-0.7189269" w="0.6950857" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cs_toolboard</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.5242485" y="2.294214" z="1.252106" />
+     <rotation x="6.01E-05" y="-0.00641147" z="0.00937404" w="-0.9999356" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_41_rubbermat</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.773364" y="0.242775321" z="-0.7925415" />
+     <rotation x="0" y="0" z="-0.9999985" w="0.00173159" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_fh_bedsideclock</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.735469" y="1.973714" z="3.212707" />
+     <rotation x="0" y="0" z="-0.7273481" w="-0.6862687" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_lestersbed</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.825922" y="-0.5512668" z="2.376892" />
+     <rotation x="0" y="0" z="0.7066893" w="-0.7075241" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_tre_bedsidetable</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.864388" y="-1.91247" z="2.376892" />
+     <rotation x="0" y="0" z="-0.7099178" w="0.7042846" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_tre_smallbookshelf</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.976151" y="1.2582" z="3.741379" />
+     <rotation x="0" y="0" z="0.7059612" w="-0.7082506" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_j_tvstand</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.6057091" y="1.585073" z="2.37265" />
+     <rotation x="0" y="0" z="-0.7003545" w="-0.7137952" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_tre_tvstand</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-3.753851" y="-1.967829" z="4.034317" />
+     <rotation x="0" y="0" z="-0.9999998" w="-0.00049502" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_cctv_cont_03</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-3.737429" y="-1.967888" z="4.311066" />
+     <rotation x="0" y="0" z="-0.9999998" w="-0.00049502" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_tv_cabinet_03</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.891236" y="1.276123" z="2.382919" />
+     <rotation x="0" y="0" z="-0.7070883" w="0.7071253" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_d_lampa</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.79621" y="-1.911931" z="3.128494" />
+     <rotation x="0" y="0" z="-0.7099178" w="0.7042846" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cf_bugzap</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.931366" y="-0.01046532" z="5.025192" />
+     <rotation x="0.5034509" y="0.5045338" z="0.4974816" w="-0.4944643" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cf_bugzap</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-6.099939" y="-0.8652814" z="0.7978058" />
+     <rotation x="0" y="0" z="0.7046385" w="-0.7095664" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cflight</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.404409" y="-0.9186677" z="2.161392" />
+     <rotation x="0.00122976" y="1.721E-05" z="-0.9998469" w="0.0174575" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cflight</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-3.778115" y="-0.8357762" z="2.155563" />
+     <rotation x="0.00122976" y="1.721E-05" z="-0.9998469" w="0.0174575" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cflight</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.483818" y="0.00835663" z="2.158752" />
+     <rotation x="0.00122976" y="1.721E-05" z="-0.9998469" w="0.0174575" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cm_light_on</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="4.340742" y="-0.3184898" z="-2.14476" />
+     <rotation x="0.00122976" y="1.721E-05" z="-0.9998469" w="0.0174575" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_game_clock_02</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-6.137139" y="-0.6833098" z="4.422851" />
+     <rotation x="0" y="0" z="-0.7088913" w="0.7053179" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_gar_door_01</archetypeName>
+     <flags value="4194336" />
+     <guid value="832377353" />
+     <position x="-1.1279366" y="-2.101939" z="-3.73594666" />
+     <rotation x="0" y="0" z="0.9999997" w="-0.00083604455" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_gar_door_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.435094" y="-2.157642" z="-3.735947" />
+     <rotation x="0" y="0" z="0.9999993" w="0.00126183" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_office_desk_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="4.346372" y="-1.69841933" z="-4.695572" />
+     <rotation x="0" y="0" z="0.999999344" w="0.00120355189" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cm_fan</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.891183" y="1.791521" z="3.345261" />
+     <rotation x="0" y="0" z="-0.7070883" w="0.7071253" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cs_hifi</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-3.781582" y="-1.929978" z="4.582641" />
+     <rotation x="0" y="0" z="-0.9998501" w="0.01731625" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_rc_overallfld</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.891201" y="0.7358121" z="3.093048" />
+     <rotation x="0" y="0" z="-0.7070883" w="0.7071253" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_rc_overalldrp</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.3401954" y="-1.224582" z="3.880768" />
+     <rotation x="0" y="0" z="0.7244655" w="0.6893113" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_rc_workbag</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-5.830767" y="1.299785" z="3.093048" />
+     <rotation x="0" y="0" z="-0.4452603" w="0.8954011" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ilev_p_easychair</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.982588" y="-0.553435" z="2.376892" />
+     <rotation x="0" y="0" z="0.7066893" w="-0.7075241" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_41_rubbermat</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.061087" y="-0.5329222" z="2.367294" />
+     <rotation x="0" y="0" z="-0.7110382" w="-0.7031535" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_fa_boot01l</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.5509962" y="-0.6049046" z="2.46611" />
+     <rotation x="0" y="0" z="0.7216065" w="0.6923034" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_fa_boot01l</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.5452572" y="-0.7441601" z="2.46611" />
+     <rotation x="0" y="0" z="0.7216065" w="0.6923034" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_fa_cap01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.800187" y="-0.7426522" z="2.966934" />
+     <rotation x="0" y="0" z="-0.8392903" w="0.5436835" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_fa_mag_rumor</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.937829" y="-0.4354666" z="3.007172" />
+     <rotation x="0" y="0" z="-0.9997951" w="0.02024566" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_fa_trainer04l</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.27797" y="-1.26763" z="2.437363" />
+     <rotation x="0.2386269" y="0.6664409" z="-0.2362989" w="-0.66564" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_res_fa_trainer04l</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.267148" y="0.01946676" z="2.44545" />
+     <rotation x="-0.01363362" y="-0.04228653" z="-0.3355505" w="-0.9409739" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>xs_prop_x18_tool_cabinet_01b</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.851576" y="-2.027646" z="-2.050308" />
+     <rotation x="0" y="0" z="-0.9999975" w="-0.00225337" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>xs_prop_x18_tool_cabinet_01c</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.098294" y="-2.019762" z="-2.236481" />
+     <rotation x="0" y="0" z="-0.9999975" w="-0.00225337" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>xs_prop_x18_tool_cabinet_01c</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.48333" y="-2.035008" z="-2.236481" />
+     <rotation x="0" y="0" z="-0.9999975" w="-0.00225337" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_plate_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.9116946" y="-1.895031" z="-2.192703" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_plate_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.9116946" y="-1.895031" z="-2.123886" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_mug_04</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.445902" y="-1.83633" z="-2.131073" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_mug_04</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.185209" y="-1.82815" z="-2.131073" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_mug_04</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.316465" y="-1.922445" z="-2.131073" />
+     <rotation x="0" y="0" z="-0.695903" w="-0.7181359" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_kettle_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.19941" y="-2.019452" z="-1.816849" />
+     <rotation x="0" y="0" z="-0.1030603" w="-0.9946752" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_coke_metalbowl_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.703509" y="-1.949949" z="-1.870361" />
+     <rotation x="0" y="0" z="-0.1030603" w="-0.9946752" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>ex_mp_h_acc_bowl_ceramic_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.262376" y="-1.88879" z="-2.194199" />
+     <rotation x="0" y="0" z="-0.1030603" w="-0.9946752" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_coke_metalbowl_02</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.665166" y="-1.872623" z="-2.194199" />
+     <rotation x="0" y="0" z="-0.1030603" w="-0.9946752" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>ex_mp_h_acc_bowl_ceramic_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.262376" y="-1.88879" z="-2.142746" />
+     <rotation x="0" y="0" z="-0.1030603" w="-0.9946752" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_coke_metalbowl_02</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-4.665166" y="-1.872623" z="-2.160034" />
+     <rotation x="0" y="0" z="-0.1030603" w="-0.9946752" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_radio_01</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.099074" y="-1.835898" z="-1.780121" />
+     <rotation x="0" y="0" z="-0.9999975" w="-0.00225337" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cm_light_on</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.8126378" y="-0.1385623" z="-1.066269" />
+     <rotation x="0.00122976" y="1.721E-05" z="-0.9998469" w="0.0174575" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cm_light_on</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-3.760427" y="-0.03557885" z="-1.073517" />
+     <rotation x="0.00122976" y="1.721E-05" z="-0.9998469" w="0.0174575" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>hash_4A30A405</archetypeName>
+     <flags value="33" />
+     <guid value="832377353" />
+     <position x="-0.891453" y="1.841456" z="0.205719" />
+     <rotation x="0" y="0" z="0.7058812" w="-0.7083303" />
+     <scaleXY value="1.367234" />
+     <scaleZ value="1.077947" />
+     <parentIndex value="-1" />
+     <lodDist value="102.16" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>apa_p_h_acc_artwalls_03</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.7283647" y="2.321919" z="4.116867" />
+     <rotation x="0" y="0" z="0.00173154" w="0.9999985" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>hei_prop_hei_pic_pb_break</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="4.720369" y="2.324178" z="-2.823166" />
+     <rotation x="0" y="0" z="0.00173154" w="0.9999985" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>hei_prop_hei_pic_ps_bike</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="3.990271" y="2.326749" z="-2.508743" />
+     <rotation x="0" y="0" z="0.00173154" w="0.9999985" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>hei_prop_hei_pic_ps_job</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="3.990271" y="2.326749" z="-3.132233" />
+     <rotation x="0" y="0" z="0.00173154" w="0.9999985" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>hei_prop_hei_pic_ps_hack</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="3.30566" y="2.329061" z="-2.823166" />
+     <rotation x="0" y="0" z="0.00173154" w="0.9999985" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_table_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.421801" y="-1.73807478" z="-0.8116989" />
+     <rotation x="0" y="0" z="-0.000312924356" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.696504354" y="-1.68978" z="-0.7865944" />
+     <rotation x="0" y="0" z="-0.999979854" w="-0.006358683" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.14959419" y="-1.6945802" z="-0.7865944" />
+     <rotation x="0" y="0" z="-0.999979854" w="-0.006358683" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.60881639" y="-1.70102489" z="-0.7865944" />
+     <rotation x="0" y="0" z="-0.999979854" w="-0.006358683" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.98873162" y="-1.70366812" z="-0.7865944" />
+     <rotation x="0" y="0" z="-0.999979854" w="-0.006358683" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.80474782" y="-1.70418668" z="-0.6661873" />
+     <rotation x="0" y="0" z="-0.999979854" w="-0.006358683" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.42716873" y="-1.698559" z="-0.6661873" />
+     <rotation x="0" y="0" z="-0.999979854" w="-0.006358683" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.9410913" y="-1.69218278" z="-0.6661873" />
+     <rotation x="0" y="0" z="-0.999979854" w="-0.006358683" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>h4_prop_h4_weed_stack_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-1.35663354" y="-1.69746947" z="-0.5426369" />
+     <rotation x="0" y="0" z="-0.999979854" w="-0.006358683" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cf_bugzap</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.9190271" y="-2.17266083" z="0.782218933" />
+     <rotation x="0" y="0" z="0.9999735" w="0.00728654861" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_drying_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-2.09348559" y="-1.98777664" z="1.8647728" />
+     <rotation x="0" y="0" z="0.002367854" w="0.9999972" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_table_01a</archetypeName>
+     <flags value="4194336" />
+     <guid value="832377353" />
+     <position x="0.128013849" y="-1.14329946" z="-0.79879" />
+     <rotation x="0" y="0" z="0.7085894" w="-0.705621064" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_drying_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="0.3427236" y="-1.99927044" z="1.8647728" />
+     <rotation x="0" y="0" z="0.002367854" w="0.9999972" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_drying_01a</archetypeName>
+     <flags value="4194337" />
+     <guid value="832377353" />
+     <position x="-0.471649051" y="-1.99538445" z="1.8647728" />
+     <rotation x="0" y="0" z="0.002367854" w="0.9999972" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_drying_01a</archetypeName>
+     <flags value="4194336" />
+     <guid value="832377353" />
+     <position x="0.35071674" y="-0.8767285" z="1.8647728" />
+     <rotation x="0" y="0" z="0.6801389" w="-0.7330833" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_drying_01a</archetypeName>
+     <flags value="4194336" />
+     <guid value="832377353" />
+     <position x="0.3862531" y="-1.30162525" z="1.8647728" />
+     <rotation x="0" y="0" z="0.709317565" w="-0.704889059" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cf_bugzap</archetypeName>
+     <flags value="4194336" />
+     <guid value="832377353" />
+     <position x="0.565976858" y="-1.24939847" z="1.126934" />
+     <rotation x="0" y="0" z="0.7084753" w="0.7057356" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>bkr_prop_weed_med_01a</archetypeName>
+     <flags value="4194336" />
+     <guid value="832377353" />
+     <position x="0.3562316" y="-0.371027976" z="0.0410575867" />
+     <rotation x="0" y="0" z="-0.8920872" w="0.45186317" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="20" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_HD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+   </entities>
+   <rooms itemType="CMloRoomDef">
+    <Item>
+     <name>limbo</name>
+     <bbMin x="-7.16393" y="-3.33128" z="-6.09372" />
+     <bbMax x="7.16393" y="3.33128" z="6.09372" />
+     <blend value="1" />
+     <timecycleName>hash_796DF604</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="5" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>0</attachedObjects>
+    </Item>
+    <Item>
+     <name>int_fav</name>
+     <bbMin x="-7.16393" y="-3.33128" z="-6.09372" />
+     <bbMax x="7.16393" y="3.33128" z="6.09372" />
+     <blend value="1" />
+     <timecycleName>hash_796DF604</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="5" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>
+      3 4 5 6 7 8 9 10 11 12
+      13 14 15 16 17 18 19 20 21 22
+      23 24 25 26 27 28 29 30 31 32
+      33 34 35 36 37 38 39 40 41 42
+      43 44 45 46 47 48 49 50 51 52
+      53 54 55 56 57 58 59 60 61 62
+      63 64 65 66 67 68 69 70 71 72
+      73 74 75 76 77 78 79 80 81 82
+      83 84 85 86 87 88 89 90 91 92
+      93 94 95 96 97 98 99 100 101 102
+      103 104 105 106 107 108 109 110 111 112
+      113 114 115 116 117 118 119 120 121 122
+      123 124 125 126 127 128 129 130 131 132
+      133 134 135 136 137 138 139 140 141 142
+      143 144 145 146 147 148 149 150 151 152
+     </attachedObjects>
+    </Item>
+   </rooms>
+   <portals itemType="CMloPortalDef">
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="0" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>0.997095, 0.932746, -5.11133, 0</Item>
+      <Item>0.997095, 0.932746, -2.89273, 0</Item>
+      <Item>0.997095, -0.212509, -2.89273, 0</Item>
+      <Item>0.997095, -0.212509, -5.11133, 0</Item>
+     </corners>
+     <attachedObjects>1</attachedObjects>
+    </Item>
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="0" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>0.732382, 1.92062, -0.861685, 0</Item>
+      <Item>0.732382, 1.92062, 1.49702, 0</Item>
+      <Item>0.732382, 0.775362, 1.49702, 0</Item>
+      <Item>0.732382, 0.775362, -0.861685, 0</Item>
+     </corners>
+     <attachedObjects>2</attachedObjects>
+    </Item>
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="0" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>-2.60433, -2.21317, -0.147034, 0</Item>
+      <Item>-2.60433, -2.21317, 0.884796, 0</Item>
+      <Item>-4.76349, -2.21317, 0.884796, 0</Item>
+      <Item>-4.76349, -2.21317, -0.147034, 0</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="0" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>-0.375448, -2.19275, 3.34793, 0</Item>
+      <Item>-0.375448, -2.19275, 4.39056, 0</Item>
+      <Item>-2.49628, -2.19275, 4.39056, 0</Item>
+      <Item>-2.53565, -2.2321, 3.30856, 0</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="0" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>0.867625, 0.994316, 3.34793, 0</Item>
+      <Item>0.867625, 0.994316, 4.50001, 0</Item>
+      <Item>0.867625, -0.765875, 4.50001, 0</Item>
+      <Item>0.867625, -0.765875, 3.34793, 0</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+   </portals>
+   <entitySets itemType="CMloEntitySet" />
+   <timeCycleModifiers itemType="CMloTimeCycleModifier" />
+  </Item>
+ </archetypes>
+ <name>hash_C08B4928</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

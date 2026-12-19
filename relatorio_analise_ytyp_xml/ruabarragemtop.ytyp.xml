@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="234.156" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="9.747619" y="192.688" z="23.2378" />
+   <bbMax x="184.136" y="232.137" z="28.5927" />
+   <bsCentre x="96.942" y="212.413" z="25.9152" />
+   <bsRadius value="89.4376" />
+   <hdTextureDist value="175.617" />
+   <name>hash_45E79DFC</name>
+   <textureDictionary>hash_45E79DFC</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_45E79DFC</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_45E79DFC</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="145.969" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.6675" y="-27.7892" z="-2.54452" />
+   <bbMax x="12.6675" y="27.7892" z="2.54452" />
+   <bsCentre x="9.5E-07" y="-6.68E-06" z="0" />
+   <bsRadius value="30.646" />
+   <hdTextureDist value="109.477" />
+   <name>hash_9B300ED2</name>
+   <textureDictionary>hash_9B300ED2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_9B300ED2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_9B300ED2</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_45E79DFC</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

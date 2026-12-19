@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.30503273" y="-8.884638" z="-38.070797" />
+   <bbMax x="6.21566772" y="6.62009668" z="6.304561" />
+   <bsCentre x="0.4553175" y="-1.13227057" z="-15.8831177" />
+   <bsRadius value="24.1986351" />
+   <hdTextureDist value="40" />
+   <name>hash_91495DA7</name>
+   <textureDictionary>hash_91495DA7</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_91495DA7</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_91495DA7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.76909542" y="-5.89335966" z="-30.7335148" />
+   <bbMax x="3.89621258" y="4.46761942" z="6.23242331" />
+   <bsCentre x="0.06355858" y="-0.7128701" z="-12.2505455" />
+   <bsRadius value="19.5741367" />
+   <hdTextureDist value="40" />
+   <name>hash_9F8AFA2A</name>
+   <textureDictionary>hash_9F8AFA2A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_9F8AFA2A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_9F8AFA2A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.6655331" y="-26.9837971" z="-61.9279" />
+   <bbMax x="21.45409" y="13.4901791" z="30.7288113" />
+   <bsCentre x="0.8942785" y="-6.746809" z="-15.5995436" />
+   <bsRadius value="54.5761642" />
+   <hdTextureDist value="40" />
+   <name>hash_FD7386CE</name>
+   <textureDictionary>hash_FD7386CE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD7386CE</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_FD7386CE</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_E465C37F</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

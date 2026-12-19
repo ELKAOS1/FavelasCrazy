@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.41659355" y="-5.82755375" z="-33.09129" />
+   <bbMax x="4.33756638" y="4.687167" z="5.358712" />
+   <bsCentre x="-0.5395136" y="-0.5701933" z="-13.8662891" />
+   <bsRadius value="20.5189285" />
+   <hdTextureDist value="40" />
+   <name>hash_BB7E3371</name>
+   <textureDictionary>hash_BB7E3371</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_BB7E3371</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_BB7E3371</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_BB7E3371</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.196956" y="-2.546845" z="0.012193" />
+   <bbMax x="2.280343" y="2.816304" z="6.233241" />
+   <bsCentre x="-0.4583065" y="0.1347294" z="3.122717" />
+   <bsRadius value="4.936234" />
+   <hdTextureDist value="25" />
+   <name>hash_AF3D2B8D</name>
+   <textureDictionary>hash_278069E1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_trees</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_AF3D2B8D</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_AF3D2B8D</name>
+     <offsetPosition x="-0.543457" y="0.404541" z="2.263611" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_s</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_AF3D2B8D</name>
+     <offsetPosition x="0" y="0" z="3.473999" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>hash_07C30DDE</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

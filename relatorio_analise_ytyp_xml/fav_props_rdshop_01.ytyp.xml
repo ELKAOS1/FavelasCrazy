@@ -1,0 +1,2781 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.641" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.84251" y="-5.11811" z="-0.0590551" />
+   <bbMax x="9.84252" y="5.11811" z="0.0590551" />
+   <bsCentre x="3.81E-06" y="0" z="0" />
+   <bsRadius value="11.0939" />
+   <hdTextureDist value="87.4806" />
+   <name>hash_8F0F276A</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_8F0F276A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_8F0F276A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="112.9" />
+   <flags value="2" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.40945" y="-4.42913" z="-5.90767" />
+   <bbMax x="4.40945" y="4.42913" z="5.90767" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="8.60006" />
+   <hdTextureDist value="84.6751" />
+   <name>hash_678C3768</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_678C3768</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_678C3768</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.601" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.19685" y="-0.160755" z="-2.38726" />
+   <bbMax x="0.19685" y="0.160755" z="2.38726" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="2.40075" />
+   <hdTextureDist value="77.7009" />
+   <name>hash_212824E5</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_212824E5</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_212824E5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.335" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.94755" z="-9.80315" />
+   <bbMax x="4.92126" y="3.6711" z="11.2376" />
+   <bsCentre x="-4.77E-06" y="-0.138225" z="0.717208" />
+   <bsRadius value="12.2232" />
+   <hdTextureDist value="88.7511" />
+   <name>hash_41B2F327</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_41B2F327</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_41B2F327</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.335" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.94755" z="-9.80315" />
+   <bbMax x="4.92126" y="3.6711" z="11.2376" />
+   <bsCentre x="-4.77E-06" y="-0.138225" z="0.717208" />
+   <bsRadius value="12.2232" />
+   <hdTextureDist value="88.7511" />
+   <name>hash_537096A2</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_537096A2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_537096A2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.335" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.94755" z="-9.80315" />
+   <bbMax x="4.92126" y="3.6711" z="11.2376" />
+   <bsCentre x="-4.77E-06" y="-0.138225" z="0.717208" />
+   <bsRadius value="12.2232" />
+   <hdTextureDist value="88.7511" />
+   <name>hash_6425B80C</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_6425B80C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_6425B80C</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.335" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.94755" z="-9.80315" />
+   <bbMax x="4.92126" y="3.6711" z="11.2376" />
+   <bsCentre x="-4.77E-06" y="-0.138225" z="0.717208" />
+   <bsRadius value="12.2232" />
+   <hdTextureDist value="88.7511" />
+   <name>hash_77FC5FB9</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_77FC5FB9</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_77FC5FB9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.335" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.94755" z="-9.80315" />
+   <bbMax x="4.92126" y="3.6711" z="11.2376" />
+   <bsCentre x="-4.77E-06" y="-0.138225" z="0.717208" />
+   <bsRadius value="12.2232" />
+   <hdTextureDist value="88.7511" />
+   <name>hash_F87160A9</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F87160A9</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F87160A9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.335" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.94755" z="-9.80315" />
+   <bbMax x="4.92126" y="3.6711" z="11.2376" />
+   <bsCentre x="-4.77E-06" y="-0.138225" z="0.717208" />
+   <bsRadius value="12.2232" />
+   <hdTextureDist value="88.7511" />
+   <name>hash_661BC7F6</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_661BC7F6</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_661BC7F6</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.795" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.33748" y="-4.80318" z="-10.9306" />
+   <bbMax x="2.38693" y="4.80319" z="11.7284" />
+   <bsCentre x="0.0247233" y="4.8E-07" z="0.398915" />
+   <bsRadius value="12.5303" />
+   <hdTextureDist value="89.0966" />
+   <name>hash_6CDFC1E0</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_6CDFC1E0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_6CDFC1E0</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.795" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.33748" y="-4.80318" z="-10.9306" />
+   <bbMax x="2.38693" y="4.80319" z="11.7284" />
+   <bsCentre x="0.0247233" y="4.8E-07" z="0.398915" />
+   <bsRadius value="12.5303" />
+   <hdTextureDist value="89.0966" />
+   <name>hash_7F1F665F</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7F1F665F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_7F1F665F</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.795" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.33748" y="-4.80318" z="-10.9306" />
+   <bbMax x="2.38693" y="4.80319" z="11.7284" />
+   <bsCentre x="0.0247233" y="4.8E-07" z="0.398915" />
+   <bsRadius value="12.5303" />
+   <hdTextureDist value="89.0966" />
+   <name>hash_D86918F9</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_D86918F9</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_D86918F9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.795" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.33748" y="-4.80318" z="-10.9306" />
+   <bbMax x="2.38693" y="4.80319" z="11.7284" />
+   <bsCentre x="0.0247233" y="4.8E-07" z="0.398915" />
+   <bsRadius value="12.5303" />
+   <hdTextureDist value="89.0966" />
+   <name>hash_EA7DBD22</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_EA7DBD22</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_EA7DBD22</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.795" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.33748" y="-4.80318" z="-10.9306" />
+   <bbMax x="2.38693" y="4.80319" z="11.7284" />
+   <bsCentre x="0.0247233" y="4.8E-07" z="0.398915" />
+   <bsRadius value="12.5303" />
+   <hdTextureDist value="89.0966" />
+   <name>hash_33B9CF95</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_33B9CF95</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_33B9CF95</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.795" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.33748" y="-4.80318" z="-10.9306" />
+   <bbMax x="2.38693" y="4.80319" z="11.7284" />
+   <bsCentre x="0.0247233" y="4.8E-07" z="0.398915" />
+   <bsRadius value="12.5303" />
+   <hdTextureDist value="89.0966" />
+   <name>hash_572AAA14</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_572AAA14</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_572AAA14</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.362" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.3622" y="-3.98957" z="-11.3295" />
+   <bbMax x="2.36221" y="3.98957" z="11.3295" />
+   <bsCentre x="6.91E-06" y="0" z="0" />
+   <bsRadius value="12.2415" />
+   <hdTextureDist value="88.7717" />
+   <name>hash_CC850211</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_CC850211</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_CC850211</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.362" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.3622" y="-3.98957" z="-11.3295" />
+   <bbMax x="2.36221" y="3.98957" z="11.3295" />
+   <bsCentre x="6.91E-06" y="0" z="0" />
+   <bsRadius value="12.2415" />
+   <hdTextureDist value="88.7717" />
+   <name>hash_DC7AA1FC</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_DC7AA1FC</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_DC7AA1FC</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.362" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.3622" y="-3.98957" z="-11.3295" />
+   <bbMax x="2.36221" y="3.98957" z="11.3295" />
+   <bsCentre x="6.91E-06" y="0" z="0" />
+   <bsRadius value="12.2415" />
+   <hdTextureDist value="88.7717" />
+   <name>hash_363DD57D</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_363DD57D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_363DD57D</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.362" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.3622" y="-3.98957" z="-11.3295" />
+   <bbMax x="2.36221" y="3.98957" z="11.3295" />
+   <bsCentre x="6.91E-06" y="0" z="0" />
+   <bsRadius value="12.2415" />
+   <hdTextureDist value="88.7717" />
+   <name>hash_47C7F891</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_47C7F891</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_47C7F891</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.362" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.3622" y="-3.98957" z="-11.3295" />
+   <bbMax x="2.36221" y="3.98957" z="11.3295" />
+   <bsCentre x="6.91E-06" y="0" z="0" />
+   <bsRadius value="12.2415" />
+   <hdTextureDist value="88.7717" />
+   <name>hash_A62DB563</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A62DB563</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A62DB563</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.362" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.3622" y="-3.98957" z="-11.3295" />
+   <bbMax x="2.36221" y="3.98957" z="11.3295" />
+   <bsCentre x="6.91E-06" y="0" z="0" />
+   <bsRadius value="12.2415" />
+   <hdTextureDist value="88.7717" />
+   <name>hash_49650E89</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_49650E89</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_49650E89</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.843" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.75" z="-9.37008" />
+   <bbMax x="4.92126" y="3.75" z="9.37008" />
+   <bsCentre x="-4.77E-06" y="0" z="0" />
+   <bsRadius value="11.2285" />
+   <hdTextureDist value="87.6321" />
+   <name>hash_421300CB</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_421300CB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_421300CB</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.843" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.75" z="-9.37008" />
+   <bbMax x="4.92126" y="3.75" z="9.37008" />
+   <bsCentre x="-4.77E-06" y="0" z="0" />
+   <bsRadius value="11.2285" />
+   <hdTextureDist value="87.6321" />
+   <name>hash_77FE6CA1</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_77FE6CA1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_77FE6CA1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.843" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.75" z="-9.37008" />
+   <bbMax x="4.92126" y="3.75" z="9.37008" />
+   <bsCentre x="-4.77E-06" y="0" z="0" />
+   <bsRadius value="11.2285" />
+   <hdTextureDist value="87.6321" />
+   <name>hash_C0797D9A</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_C0797D9A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_C0797D9A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.843" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.75" z="-9.37008" />
+   <bbMax x="4.92126" y="3.75" z="9.37008" />
+   <bsCentre x="-4.77E-06" y="0" z="0" />
+   <bsRadius value="11.2285" />
+   <hdTextureDist value="87.6321" />
+   <name>hash_AF1EDAE5</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_AF1EDAE5</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_AF1EDAE5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.843" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.75" z="-9.37008" />
+   <bbMax x="4.92126" y="3.75" z="9.37008" />
+   <bsCentre x="-4.77E-06" y="0" z="0" />
+   <bsRadius value="11.2285" />
+   <hdTextureDist value="87.6321" />
+   <name>hash_9D5CB761</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_9D5CB761</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_9D5CB761</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.843" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-3.75" z="-9.37008" />
+   <bbMax x="4.92126" y="3.75" z="9.37008" />
+   <bsCentre x="-4.77E-06" y="0" z="0" />
+   <bsRadius value="11.2285" />
+   <hdTextureDist value="87.6321" />
+   <name>hash_6130BE24</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_6130BE24</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_6130BE24</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.149" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.26181" z="-12.615" />
+   <bbMax x="1.77166" y="4.26181" z="12.615" />
+   <bsCentre x="1.55E-06" y="-2.4E-07" z="0" />
+   <bsRadius value="13.4328" />
+   <hdTextureDist value="90.1119" />
+   <name>hash_75DCE902</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_75DCE902</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_75DCE902</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.149" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.26181" z="-12.615" />
+   <bbMax x="1.77166" y="4.26181" z="12.615" />
+   <bsCentre x="1.55E-06" y="-2.4E-07" z="0" />
+   <bsRadius value="13.4328" />
+   <hdTextureDist value="90.1119" />
+   <name>hash_5B8BB460</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5B8BB460</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_5B8BB460</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.149" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.26181" z="-12.615" />
+   <bbMax x="1.77166" y="4.26181" z="12.615" />
+   <bsCentre x="1.55E-06" y="-2.4E-07" z="0" />
+   <bsRadius value="13.4328" />
+   <hdTextureDist value="90.1119" />
+   <name>hash_98C02EC8</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_98C02EC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_98C02EC8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.149" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.26181" z="-12.615" />
+   <bbMax x="1.77166" y="4.26181" z="12.615" />
+   <bsCentre x="1.55E-06" y="-2.4E-07" z="0" />
+   <bsRadius value="13.4328" />
+   <hdTextureDist value="90.1119" />
+   <name>hash_66AA4A9D</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_66AA4A9D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_66AA4A9D</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.149" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.26181" z="-12.615" />
+   <bbMax x="1.77166" y="4.26181" z="12.615" />
+   <bsCentre x="1.55E-06" y="-2.4E-07" z="0" />
+   <bsRadius value="13.4328" />
+   <hdTextureDist value="90.1119" />
+   <name>hash_BF067B54</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_BF067B54</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_BF067B54</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.149" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.26181" z="-12.615" />
+   <bbMax x="1.77166" y="4.26181" z="12.615" />
+   <bsCentre x="1.55E-06" y="-2.4E-07" z="0" />
+   <bsRadius value="13.4328" />
+   <hdTextureDist value="90.1119" />
+   <name>hash_4ECB1959</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_4ECB1959</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_4ECB1959</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="107.77" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.43629" y="-1.75939" z="1.31613" />
+   <bbMax x="4.04274" y="3.80477" z="3.43245" />
+   <bsCentre x="-0.196776" y="1.02269" z="2.37429" />
+   <bsRadius value="5.18007" />
+   <hdTextureDist value="80.8276" />
+   <name>hash_66C5B5DB</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_66C5B5DB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_66C5B5DB</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="101.072" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.306152" y="-0.326721" z="-0.557373" />
+   <bbMax x="0.306152" y="0.326721" z="0.557373" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.714941" />
+   <hdTextureDist value="75.8043" />
+   <name>hash_F6DEEA32</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F6DEEA32</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F6DEEA32</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="114.031" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.38583" y="-3.39567" z="-8.0315" />
+   <bbMax x="3.38583" y="3.39567" z="8.0315" />
+   <bsCentre x="7.2E-07" y="2.4E-07" z="0" />
+   <bsRadius value="9.35411" />
+   <hdTextureDist value="85.5234" />
+   <name>hash_9D1EA921</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_9D1EA921</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_9D1EA921</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="114.031" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.38583" y="-3.39567" z="-8.0315" />
+   <bbMax x="3.38583" y="3.39567" z="8.0315" />
+   <bsCentre x="7.2E-07" y="2.4E-07" z="0" />
+   <bsRadius value="9.35411" />
+   <hdTextureDist value="85.5234" />
+   <name>hash_AF7F4DE2</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_AF7F4DE2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_AF7F4DE2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="114.031" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.38583" y="-3.39567" z="-8.0315" />
+   <bbMax x="3.38583" y="3.39567" z="8.0315" />
+   <bsCentre x="7.2E-07" y="2.4E-07" z="0" />
+   <bsRadius value="9.35411" />
+   <hdTextureDist value="85.5234" />
+   <name>hash_456DF9BD</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_456DF9BD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_456DF9BD</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="114.031" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.38583" y="-3.39567" z="-8.0315" />
+   <bbMax x="3.38583" y="3.39567" z="8.0315" />
+   <bsCentre x="7.2E-07" y="2.4E-07" z="0" />
+   <bsRadius value="9.35411" />
+   <hdTextureDist value="85.5234" />
+   <name>hash_57A49E2A</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_57A49E2A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_57A49E2A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="114.031" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.38583" y="-3.39567" z="-8.0315" />
+   <bbMax x="3.38583" y="3.39567" z="8.0315" />
+   <bsCentre x="7.2E-07" y="2.4E-07" z="0" />
+   <bsRadius value="9.35411" />
+   <hdTextureDist value="85.5234" />
+   <name>hash_59E9A2B4</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_59E9A2B4</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_59E9A2B4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="114.031" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.38583" y="-3.39567" z="-8.0315" />
+   <bbMax x="3.38583" y="3.39567" z="8.0315" />
+   <bsCentre x="7.2E-07" y="2.4E-07" z="0" />
+   <bsRadius value="9.35411" />
+   <hdTextureDist value="85.5234" />
+   <name>hash_73C6634B</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_73C6634B</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_73C6634B</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="102.278" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.996692" y="-1.01415" z="-0.534207" />
+   <bbMax x="0.996692" y="1.01414" z="0.534207" />
+   <bsCentre x="0" y="-4.8E-07" z="2.4E-07" />
+   <bsRadius value="1.51897" />
+   <hdTextureDist value="76.7088" />
+   <name>hash_02E2EC4E</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_02E2EC4E</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_02E2EC4E</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="101.959" />
+   <flags value="67239936" />
+   <specialAttribute value="7" />
+   <bbMin x="-0.0116067" y="-0.0200866" z="-1.1055" />
+   <bbMax x="1.25437" y="0.0351419" z="1.17797" />
+   <bsCentre x="0.621381" y="0.0075276" z="0.0362372" />
+   <bsRadius value="1.30575" />
+   <hdTextureDist value="76.469" />
+   <name>hash_4201A1B0</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_4201A1B0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_4201A1B0</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.301" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.34625" y="-0.521653" z="-1.58427" />
+   <bbMax x="1.45545" y="0.69701" z="1.58426" />
+   <bsCentre x="0.0546005" y="0.0876783" z="-4.8E-07" />
+   <bsRadius value="2.20081" />
+   <hdTextureDist value="77.4759" />
+   <name>hash_CFE600EA</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_CFE600EA</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_CFE600EA</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="115.473" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.27826" y="-4.02469" z="-8.59252" />
+   <bbMax x="3.32175" y="3.85204" z="9.297031" />
+   <bsCentre x="0.0217474" y="-0.0863228" z="0.352252" />
+   <bsRadius value="10.3155" />
+   <hdTextureDist value="86.6049" />
+   <name>hash_FD4DE822</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD4DE822</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_FD4DE822</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="115.473" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.27826" y="-4.02469" z="-8.59252" />
+   <bbMax x="3.32175" y="3.85204" z="9.297031" />
+   <bsCentre x="0.0217474" y="-0.0863228" z="0.352252" />
+   <bsRadius value="10.3155" />
+   <hdTextureDist value="86.6049" />
+   <name>hash_F50AD79C</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F50AD79C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F50AD79C</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="115.473" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.27826" y="-4.02469" z="-8.59252" />
+   <bbMax x="3.32175" y="3.85204" z="9.297031" />
+   <bsCentre x="0.0217474" y="-0.0863228" z="0.352252" />
+   <bsRadius value="10.3155" />
+   <hdTextureDist value="86.6049" />
+   <name>hash_22AAB2D7</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_22AAB2D7</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_22AAB2D7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="115.473" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.27826" y="-4.02469" z="-8.59252" />
+   <bbMax x="3.32175" y="3.85204" z="9.297031" />
+   <bsCentre x="0.0217474" y="-0.0863228" z="0.352252" />
+   <bsRadius value="10.3155" />
+   <hdTextureDist value="86.6049" />
+   <name>hash_186C9E5B</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_186C9E5B</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_186C9E5B</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="115.473" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.27826" y="-4.02469" z="-8.59252" />
+   <bbMax x="3.32175" y="3.85204" z="9.297031" />
+   <bsCentre x="0.0217474" y="-0.0863228" z="0.352252" />
+   <bsRadius value="10.3155" />
+   <hdTextureDist value="86.6049" />
+   <name>hash_94EC9761</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_94EC9761</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_94EC9761</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="115.473" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.27826" y="-4.02469" z="-8.59252" />
+   <bbMax x="3.32175" y="3.85204" z="9.297031" />
+   <bsCentre x="0.0217474" y="-0.0863228" z="0.352252" />
+   <bsRadius value="10.3155" />
+   <hdTextureDist value="86.6049" />
+   <name>hash_3E99F8F3</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_3E99F8F3</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_3E99F8F3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.427" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.99601" y="-5.74018" z="-10.4795" />
+   <bbMax x="4.99601" y="5.74018" z="10.4795" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.9511" />
+   <hdTextureDist value="89.5699" />
+   <name>hash_558197A4</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_558197A4</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_558197A4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.427" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.99601" y="-5.74018" z="-10.4795" />
+   <bbMax x="4.99601" y="5.74018" z="10.4795" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.9511" />
+   <hdTextureDist value="89.5699" />
+   <name>hash_83C17423</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_83C17423</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_83C17423</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.427" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.99601" y="-5.74018" z="-10.4795" />
+   <bbMax x="4.99601" y="5.74018" z="10.4795" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.9511" />
+   <hdTextureDist value="89.5699" />
+   <name>hash_02F9F29A</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_02F9F29A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_02F9F29A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.427" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.99601" y="-5.74018" z="-10.4795" />
+   <bbMax x="4.99601" y="5.74018" z="10.4795" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.9511" />
+   <hdTextureDist value="89.5699" />
+   <name>hash_F950DF48</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F950DF48</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F950DF48</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.427" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.99601" y="-5.74018" z="-10.4795" />
+   <bbMax x="4.99601" y="5.74018" z="10.4795" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.9511" />
+   <hdTextureDist value="89.5699" />
+   <name>hash_265DB95D</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_265DB95D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_265DB95D</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.427" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.99601" y="-5.74018" z="-10.4795" />
+   <bbMax x="4.99601" y="5.74018" z="10.4795" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.9511" />
+   <hdTextureDist value="89.5699" />
+   <name>hash_1450A461</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1450A461</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_1450A461</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="104.538" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.75591" y="-4.998E-05" z="-1.24741" />
+   <bbMax x="2.75591" y="5.002E-05" z="1.24741" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="3.02507" />
+   <hdTextureDist value="78.4032" />
+   <name>hash_55604E1B</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_55604E1B</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_55604E1B</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="104.538" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.75591" y="-4.998E-05" z="-1.24741" />
+   <bbMax x="2.75591" y="5.002E-05" z="1.24741" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="3.02507" />
+   <hdTextureDist value="78.4032" />
+   <name>hash_61066567</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_61066567</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_61066567</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="104.538" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.75591" y="-4.998E-05" z="-1.24741" />
+   <bbMax x="2.75591" y="5.002E-05" z="1.24741" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="3.02507" />
+   <hdTextureDist value="78.4032" />
+   <name>hash_31E28720</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_31E28720</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_31E28720</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="104.538" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.75591" y="-4.998E-05" z="-1.24741" />
+   <bbMax x="2.75591" y="5.002E-05" z="1.24741" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="3.02507" />
+   <hdTextureDist value="78.4032" />
+   <name>hash_56D868D0</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_56D868D0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_56D868D0</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100.866" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.05971611" y="-0.0597163" z="-0.570958" />
+   <bbMax x="0.05971611" y="0.0597163" z="0.570958" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.57717" />
+   <hdTextureDist value="75.6493" />
+   <name>hash_A0F6D5C1</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A0F6D5C1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A0F6D5C1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.32" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.78506" y="-4.09398" z="-10.8661" />
+   <bbMax x="3.78506" y="4.09398" z="10.8661" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.2131" />
+   <hdTextureDist value="88.7397" />
+   <name>hash_D4454520</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_D4454520</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_D4454520</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.32" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.78506" y="-4.09398" z="-10.8661" />
+   <bbMax x="3.78506" y="4.09398" z="10.8661" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.2131" />
+   <hdTextureDist value="88.7397" />
+   <name>hash_021920C7</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_021920C7</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_021920C7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.32" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.78506" y="-4.09398" z="-10.8661" />
+   <bbMax x="3.78506" y="4.09398" z="10.8661" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.2131" />
+   <hdTextureDist value="88.7397" />
+   <name>hash_BFF19C79</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_BFF19C79</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_BFF19C79</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.32" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.78506" y="-4.09398" z="-10.8661" />
+   <bbMax x="3.78506" y="4.09398" z="10.8661" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.2131" />
+   <hdTextureDist value="88.7397" />
+   <name>hash_EFAA7BEA</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_EFAA7BEA</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_EFAA7BEA</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.32" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.78506" y="-4.09398" z="-10.8661" />
+   <bbMax x="3.78506" y="4.09398" z="10.8661" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.2131" />
+   <hdTextureDist value="88.7397" />
+   <name>hash_9D0FD6B6</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_9D0FD6B6</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_9D0FD6B6</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.32" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.78506" y="-4.09398" z="-10.8661" />
+   <bbMax x="3.78506" y="4.09398" z="10.8661" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.2131" />
+   <hdTextureDist value="88.7397" />
+   <name>hash_C6128906</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_C6128906</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_C6128906</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="102.851" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.81164" y="-0.0597164" z="-0.570958" />
+   <bbMax x="1.81164" y="0.0597164" z="0.570958" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.90042" />
+   <hdTextureDist value="77.138" />
+   <name>hash_611ED652</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_611ED652</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_611ED652</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="102.935" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.92984" y="-0.0597165" z="-0.570958" />
+   <bbMax x="1.81164" y="0.0597163" z="0.570958" />
+   <bsCentre x="-0.0591036" y="0" z="0" />
+   <bsRadius value="1.95684" />
+   <hdTextureDist value="77.2014" />
+   <name>hash_BC2512CD</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_BC2512CD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_BC2512CD</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="104.166" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.65804" y="-0.0597164" z="-0.570958" />
+   <bbMax x="2.77626" y="0.0597164" z="0.570958" />
+   <bsCentre x="0.0591063" y="0" z="0" />
+   <bsRadius value="2.77713" />
+   <hdTextureDist value="78.1243" />
+   <name>hash_2AC3699C</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_2AC3699C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_2AC3699C</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="104.252" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.77626" y="-0.0597164" z="-0.570958" />
+   <bbMax x="2.77626" y="0.0597164" z="0.570958" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="2.83499" />
+   <hdTextureDist value="78.1894" />
+   <name>hash_05572898</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_05572898</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_05572898</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="101.609" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.906125" y="-0.0597163" z="-0.570958" />
+   <bbMax x="0.906125" y="0.0597163" z="0.570958" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.07267" />
+   <hdTextureDist value="76.2068" />
+   <name>hash_FC928D3B</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FC928D3B</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_FC928D3B</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="101.685" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.02434" y="-0.0597164" z="-0.570958" />
+   <bbMax x="0.906125" y="0.0597164" z="0.570958" />
+   <bsCentre x="-0.0591055" y="0" z="0" />
+   <bsRadius value="1.12304" />
+   <hdTextureDist value="76.2634" />
+   <name>hash_8DB13CBA</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_8DB13CBA</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_8DB13CBA</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="101.707" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.02433" y="-0.194107" z="-0.570958" />
+   <bbMax x="0.906123" y="0.194107" z="0.570958" />
+   <bsCentre x="-0.0591054" y="0" z="0" />
+   <bsRadius value="1.13813" />
+   <hdTextureDist value="76.28041" />
+   <name>hash_CF53B27A</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_CF53B27A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_CF53B27A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="101.633" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.906123" y="-0.194107" z="-0.570958" />
+   <bbMax x="0.906123" y="0.194107" z="0.570958" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.08845" />
+   <hdTextureDist value="76.2245" />
+   <name>hash_199D15F9</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_199D15F9</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_199D15F9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="113.694" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.00591" y="-0.964568" z="-8.14666" />
+   <bbMax x="4.00591" y="0.964568" z="8.14666" />
+   <bsCentre x="2.4E-07" y="0" z="4.8E-07" />
+   <bsRadius value="9.12939" />
+   <hdTextureDist value="85.2706" />
+   <name>hash_8FA7A3B0</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_8FA7A3B0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_8FA7A3B0</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="113.694" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.00591" y="-0.964568" z="-8.14666" />
+   <bbMax x="4.00591" y="0.964568" z="8.14666" />
+   <bsCentre x="2.4E-07" y="0" z="4.8E-07" />
+   <bsRadius value="9.12939" />
+   <hdTextureDist value="85.2706" />
+   <name>hash_E5A24FC4</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_E5A24FC4</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_E5A24FC4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="113.694" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.00591" y="-0.964568" z="-8.14666" />
+   <bbMax x="4.00591" y="0.964568" z="8.14666" />
+   <bsCentre x="2.4E-07" y="0" z="4.8E-07" />
+   <bsRadius value="9.12939" />
+   <hdTextureDist value="85.2706" />
+   <name>hash_F35DEB3B</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F35DEB3B</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F35DEB3B</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="113.694" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.00591" y="-0.964568" z="-8.14666" />
+   <bbMax x="4.00591" y="0.964568" z="8.14666" />
+   <bsCentre x="2.4E-07" y="0" z="4.8E-07" />
+   <bsRadius value="9.12939" />
+   <hdTextureDist value="85.2706" />
+   <name>hash_7737F2D1</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7737F2D1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_7737F2D1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="113.694" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.00591" y="-0.964568" z="-8.14666" />
+   <bbMax x="4.00591" y="0.964568" z="8.14666" />
+   <bsCentre x="2.4E-07" y="0" z="4.8E-07" />
+   <bsRadius value="9.12939" />
+   <hdTextureDist value="85.2706" />
+   <name>hash_4D249EAB</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_4D249EAB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_4D249EAB</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="113.694" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.00591" y="-0.964568" z="-8.14666" />
+   <bbMax x="4.00591" y="0.964568" z="8.14666" />
+   <bsCentre x="2.4E-07" y="0" z="4.8E-07" />
+   <bsRadius value="9.12939" />
+   <hdTextureDist value="85.2706" />
+   <name>hash_5A0A3876</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5A0A3876</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_5A0A3876</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="113.694" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.00591" y="-0.964568" z="-8.14666" />
+   <bbMax x="4.00591" y="0.964568" z="8.14666" />
+   <bsCentre x="2.4E-07" y="0" z="4.8E-07" />
+   <bsRadius value="9.12939" />
+   <hdTextureDist value="85.2706" />
+   <name>hash_B0B2E5C6</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_B0B2E5C6</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_B0B2E5C6</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="113.694" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.00591" y="-0.964568" z="-8.14666" />
+   <bbMax x="4.00591" y="0.964568" z="8.14666" />
+   <bsCentre x="2.4E-07" y="0" z="4.8E-07" />
+   <bsRadius value="9.12939" />
+   <hdTextureDist value="85.2706" />
+   <name>hash_343DECDE</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_343DECDE</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_343DECDE</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="113.694" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.00591" y="-0.964568" z="-8.14666" />
+   <bbMax x="4.00591" y="0.964568" z="8.14666" />
+   <bsCentre x="2.4E-07" y="0" z="4.8E-07" />
+   <bsRadius value="9.12939" />
+   <hdTextureDist value="85.2706" />
+   <name>hash_020D087D</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_020D087D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_020D087D</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="121.662" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.0394" y="-6.88976" z="-7.76447" />
+   <bbMax x="10.0394" y="6.88976" z="7.76447" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="14.4411" />
+   <hdTextureDist value="91.2462" />
+   <name>hash_17189105</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_17189105</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_17189105</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="111.152" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.40945" y="-0.964567" z="-5.90767" />
+   <bbMax x="4.40945" y="0.964567" z="5.90767" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="7.43466" />
+   <hdTextureDist value="83.364" />
+   <name>hash_A8A25200</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A8A25200</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A8A25200</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="111.152" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.40945" y="-0.964567" z="-5.90767" />
+   <bbMax x="4.40945" y="0.964567" z="5.90767" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="7.43466" />
+   <hdTextureDist value="83.364" />
+   <name>hash_2AD9BF24</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_2AD9BF24</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_2AD9BF24</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="107.783" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.4126" y="-0.969973" z="0.818894" />
+   <bbMax x="4.4063" y="0.969969" z="5.9339" />
+   <bsCentre x="-0.00314856" y="-1.91E-06" z="3.37639" />
+   <bsRadius value="5.18892" />
+   <hdTextureDist value="80.8375" />
+   <name>hash_F0DFDF22</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F0DFDF22</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F0DFDF22</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="107.774" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.40945" y="-0.969971" z="0.818894" />
+   <bbMax x="4.40945" y="0.969971" z="5.90767" />
+   <bsCentre x="0" y="-1.8E-07" z="3.36328" />
+   <bsRadius value="5.18247" />
+   <hdTextureDist value="80.8303" />
+   <name>hash_146B9248</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_146B9248</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_146B9248</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="111.275" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.53421" y="-1.01521" z="-5.90668" />
+   <bbMax x="4.53823" y="1.01521" z="5.90668" />
+   <bsCentre x="0.00201154" y="6E-07" z="0" />
+   <bsRadius value="7.51644" />
+   <hdTextureDist value="83.456" />
+   <name>hash_47C30DCB</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_47C30DCB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_47C30DCB</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="111.164" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.4126" y="-1.01521" z="-5.90668" />
+   <bbMax x="4.4126" y="1.01521" z="5.90668" />
+   <bsCentre x="-4.8E-07" y="6E-07" z="0" />
+   <bsRadius value="7.44248" />
+   <hdTextureDist value="83.37281" />
+   <name>hash_703A49E8</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_703A49E8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_703A49E8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="110.164" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.2988" y="-2.62974" z="-5.90557" />
+   <bbMax x="-5.90546" y="2.35426" z="5.90546" />
+   <bsCentre x="-8.10212" y="-0.137738" z="-5.388E-05" />
+   <bsRadius value="6.77573" />
+   <hdTextureDist value="82.62271" />
+   <name>hash_F601F022</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F601F022</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F601F022</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="109.226" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.75596" y="-1.44864" z="-5.90557" />
+   <bbMax x="-5.90546" y="1.44864" z="5.90546" />
+   <bsCentre x="-6.83071" y="-2.4E-07" z="-5.603E-05" />
+   <bsRadius value="6.15059" />
+   <hdTextureDist value="81.9194" />
+   <name>hash_2CD85DCE</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_2CD85DCE</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_2CD85DCE</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="112.715" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.90557" y="-1.44864" z="-5.90557" />
+   <bbMax x="5.90557" y="1.44864" z="5.90557" />
+   <bsCentre x="-2.4E-07" y="2.4E-07" z="0" />
+   <bsRadius value="8.47644" />
+   <hdTextureDist value="84.53601" />
+   <name>hash_61ECAD4D</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_61ECAD4D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_61ECAD4D</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.298" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.0269" y="-3.86248" z="-10.4223" />
+   <bbMax x="5.0269" y="3.86248" z="10.4223" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.1989" />
+   <hdTextureDist value="88.7237" />
+   <name>hash_40CE98B9</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_40CE98B9</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_40CE98B9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.298" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.0269" y="-3.86248" z="-10.4223" />
+   <bbMax x="5.0269" y="3.86248" z="10.4223" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.1989" />
+   <hdTextureDist value="88.7237" />
+   <name>hash_4FF4B705</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_4FF4B705</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_4FF4B705</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.298" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.0269" y="-3.86248" z="-10.4223" />
+   <bbMax x="5.0269" y="3.86248" z="10.4223" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.1989" />
+   <hdTextureDist value="88.7237" />
+   <name>hash_954AC1B0</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_954AC1B0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_954AC1B0</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.298" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.0269" y="-3.86248" z="-10.4223" />
+   <bbMax x="5.0269" y="3.86248" z="10.4223" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.1989" />
+   <hdTextureDist value="88.7237" />
+   <name>hash_B289FC2E</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_B289FC2E</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_B289FC2E</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.298" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.0269" y="-3.86248" z="-10.4223" />
+   <bbMax x="5.0269" y="3.86248" z="10.4223" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.1989" />
+   <hdTextureDist value="88.7237" />
+   <name>hash_99884A2F</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_99884A2F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_99884A2F</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.298" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.0269" y="-3.86248" z="-10.4223" />
+   <bbMax x="5.0269" y="3.86248" z="10.4223" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.1989" />
+   <hdTextureDist value="88.7237" />
+   <name>hash_F7BA6C55</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F7BA6C55</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F7BA6C55</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.793" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.36221" y="-0.590551" z="-0.137795" />
+   <bbMax x="2.3622" y="0.590551" z="0.137795" />
+   <bsCentre x="-1.91E-06" y="2.4E-07" z="0" />
+   <bsRadius value="2.4388" />
+   <hdTextureDist value="77.7437" />
+   <name>hash_68A5921F</name>
+   <textureDictionary>hash_68A5921F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_68A5921F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_68A5921F</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.861" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-5.6794" z="-11.437" />
+   <bbMax x="3.34646" y="5.92671" z="12.9383" />
+   <bsCentre x="-1.67E-06" y="0.123655" z="0.750663" />
+   <bsRadius value="13.9073" />
+   <hdTextureDist value="90.6457" />
+   <name>hash_7CF3944A</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7CF3944A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_7CF3944A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.861" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-5.6794" z="-11.437" />
+   <bbMax x="3.34646" y="5.92671" z="12.9383" />
+   <bsCentre x="-1.67E-06" y="0.123655" z="0.750663" />
+   <bsRadius value="13.9073" />
+   <hdTextureDist value="90.6457" />
+   <name>hash_8B2530B1</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_8B2530B1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_8B2530B1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.861" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-5.6794" z="-11.437" />
+   <bbMax x="3.34646" y="5.92671" z="12.9383" />
+   <bsCentre x="-1.67E-06" y="0.123655" z="0.750663" />
+   <bsRadius value="13.9073" />
+   <hdTextureDist value="90.6457" />
+   <name>hash_82BB1FDD</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_82BB1FDD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_82BB1FDD</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.861" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-5.6794" z="-11.437" />
+   <bbMax x="3.34646" y="5.92671" z="12.9383" />
+   <bsCentre x="-1.67E-06" y="0.123655" z="0.750663" />
+   <bsRadius value="13.9073" />
+   <hdTextureDist value="90.6457" />
+   <name>hash_AFF1FA4A</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_AFF1FA4A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_AFF1FA4A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.861" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-5.6794" z="-11.437" />
+   <bbMax x="3.34646" y="5.92671" z="12.9383" />
+   <bsCentre x="-1.67E-06" y="0.123655" z="0.750663" />
+   <bsRadius value="13.9073" />
+   <hdTextureDist value="90.6457" />
+   <name>hash_464826F8</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_464826F8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_464826F8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.861" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-5.6794" z="-11.437" />
+   <bbMax x="3.34646" y="5.92671" z="12.9383" />
+   <bsCentre x="-1.67E-06" y="0.123655" z="0.750663" />
+   <bsRadius value="13.9073" />
+   <hdTextureDist value="90.6457" />
+   <name>hash_A283C1E9</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A283C1E9</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A283C1E9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.491" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-3.78634" z="-9.763779" />
+   <bbMax x="3.34646" y="3.78634" z="9.763779" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="10.9939" />
+   <hdTextureDist value="87.3682" />
+   <name>hash_5D2B5836</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5D2B5836</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_5D2B5836</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.491" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-3.78634" z="-9.763779" />
+   <bbMax x="3.34646" y="3.78634" z="9.763779" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="10.9939" />
+   <hdTextureDist value="87.3682" />
+   <name>hash_6B6574AA</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_6B6574AA</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_6B6574AA</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.491" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-3.78634" z="-9.763779" />
+   <bbMax x="3.34646" y="3.78634" z="9.763779" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="10.9939" />
+   <hdTextureDist value="87.3682" />
+   <name>hash_1B5AD48E</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1B5AD48E</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_1B5AD48E</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.491" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-3.78634" z="-9.763779" />
+   <bbMax x="3.34646" y="3.78634" z="9.763779" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="10.9939" />
+   <hdTextureDist value="87.3682" />
+   <name>hash_294D7073</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_294D7073</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_294D7073</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.491" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-3.78634" z="-9.763779" />
+   <bbMax x="3.34646" y="3.78634" z="9.763779" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="10.9939" />
+   <hdTextureDist value="87.3682" />
+   <name>hash_F7FF0DD7</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F7FF0DD7</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F7FF0DD7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.491" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.34646" y="-3.78634" z="-9.763779" />
+   <bbMax x="3.34646" y="3.78634" z="9.763779" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="10.9939" />
+   <hdTextureDist value="87.3682" />
+   <name>hash_D456A58E</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_D456A58E</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_D456A58E</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="102.483" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.21597" y="-1.12562" z="-0.440334" />
+   <bbMax x="0.896609" y="0.979659" z="0.996922" />
+   <bsCentre x="-0.15968" y="-0.0729783" z="0.278294" />
+   <bsRadius value="1.65536" />
+   <hdTextureDist value="76.86229" />
+   <name>hash_62502B2F</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_62502B2F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_62502B2F</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.627" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.09155" y="-1.99231" z="-0.822423" />
+   <bbMax x="1.14795" y="1.98523" z="0.773804" />
+   <bsCentre x="0.028198" y="-0.00354004" z="-0.0243097" />
+   <bsRadius value="2.41786" />
+   <hdTextureDist value="77.7201" />
+   <name>hash_8A9FB3BF</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_8A9FB3BF</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_8A9FB3BF</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="117.69" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-2.09376" z="-10.511" />
+   <bbMax x="4.92126" y="2.09376" z="10.511" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.7934" />
+   <hdTextureDist value="88.2675" />
+   <name>hash_A1A4D260</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A1A4D260</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A1A4D260</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="117.69" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-2.09376" z="-10.511" />
+   <bbMax x="4.92126" y="2.09376" z="10.511" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.7934" />
+   <hdTextureDist value="88.2675" />
+   <name>hash_93E836E7</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_93E836E7</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_93E836E7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="117.69" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-2.09376" z="-10.511" />
+   <bbMax x="4.92126" y="2.09376" z="10.511" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.7934" />
+   <hdTextureDist value="88.2675" />
+   <name>hash_3CF88909</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_3CF88909</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_3CF88909</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="117.69" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-2.09376" z="-10.511" />
+   <bbMax x="4.92126" y="2.09376" z="10.511" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.7934" />
+   <hdTextureDist value="88.2675" />
+   <name>hash_2F36ED82</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_2F36ED82</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_2F36ED82</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="117.69" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-2.09376" z="-10.511" />
+   <bbMax x="4.92126" y="2.09376" z="10.511" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.7934" />
+   <hdTextureDist value="88.2675" />
+   <name>hash_5913413E</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5913413E</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_5913413E</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="117.69" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.92126" y="-2.09376" z="-10.511" />
+   <bbMax x="4.92126" y="2.09376" z="10.511" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.7934" />
+   <hdTextureDist value="88.2675" />
+   <name>hash_8EE71AB0</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_8EE71AB0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_8EE71AB0</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="107.399" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.21879" y="-1.70383" z="-1.4814" />
+   <bbMax x="2.37592" y="1.09983" z="8.2677" />
+   <bsCentre x="0.0785655" y="-0.302001" z="3.39315" />
+   <bsRadius value="5.56814" />
+   <hdTextureDist value="80.5493" />
+   <name>hash_EFC54220</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_EFC54220</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_EFC54220</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.676" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.58504" y="-0.326861" z="-1.62356" />
+   <bbMax x="1.58177" y="0.291292" z="2.06673" />
+   <bsCentre x="-0.0016368" y="-0.0177842" z="0.221585" />
+   <bsRadius value="2.45097" />
+   <hdTextureDist value="77.7573" />
+   <name>hash_99654F69</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_99654F69</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_99654F69</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.676" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.58504" y="-0.326861" z="-1.62356" />
+   <bbMax x="1.58177" y="0.291292" z="2.06673" />
+   <bsCentre x="-0.0016368" y="-0.0177842" z="0.221585" />
+   <bsRadius value="2.45097" />
+   <hdTextureDist value="77.7573" />
+   <name>hash_A1FB6095</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A1FB6095</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A1FB6095</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.676" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.58504" y="-0.326861" z="-1.62356" />
+   <bbMax x="1.58177" y="0.291292" z="2.06673" />
+   <bsCentre x="-0.0016368" y="-0.0177842" z="0.221585" />
+   <bsRadius value="2.45097" />
+   <hdTextureDist value="77.7573" />
+   <name>hash_73B98412</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_73B98412</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_73B98412</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.676" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.58504" y="-0.326861" z="-1.62356" />
+   <bbMax x="1.58177" y="0.291292" z="2.06673" />
+   <bsCentre x="-0.0016368" y="-0.0177842" z="0.221585" />
+   <bsRadius value="2.45097" />
+   <hdTextureDist value="77.7573" />
+   <name>hash_2C0E179E</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_2C0E179E</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_2C0E179E</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.396" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.57481" y="-0.0984252" z="-1.62356" />
+   <bbMax x="1.5748" y="0.0984252" z="1.62356" />
+   <bsCentre x="-1.91E-06" y="0" z="0" />
+   <bsRadius value="2.26399" />
+   <hdTextureDist value="77.547" />
+   <name>hash_335A8475</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_335A8475</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_335A8475</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.396" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.57481" y="-0.0984252" z="-1.62356" />
+   <bbMax x="1.5748" y="0.0984252" z="1.62356" />
+   <bsCentre x="-1.91E-06" y="0" z="0" />
+   <bsRadius value="2.26399" />
+   <hdTextureDist value="77.547" />
+   <name>hash_1D385829</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1D385829</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_1D385829</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.396" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.57481" y="-0.0984252" z="-1.62356" />
+   <bbMax x="1.5748" y="0.0984252" z="1.62356" />
+   <bsCentre x="-1.91E-06" y="0" z="0" />
+   <bsRadius value="2.26399" />
+   <hdTextureDist value="77.547" />
+   <name>hash_5BA4D501</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5BA4D501</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_5BA4D501</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.396" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.57481" y="-0.0984252" z="-1.62356" />
+   <bbMax x="1.5748" y="0.0984252" z="1.62356" />
+   <bsCentre x="-1.91E-06" y="0" z="0" />
+   <bsRadius value="2.26399" />
+   <hdTextureDist value="77.547" />
+   <name>hash_39C8B313</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_39C8B313</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_39C8B313</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.919" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.06496" z="-11.8077" />
+   <bbMax x="1.77165" y="4.06496" z="11.8077" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.6129" />
+   <hdTextureDist value="89.1895" />
+   <name>hash_662FE813</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_662FE813</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_662FE813</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.919" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.06496" z="-11.8077" />
+   <bbMax x="1.77165" y="4.06496" z="11.8077" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.6129" />
+   <hdTextureDist value="89.1895" />
+   <name>hash_587D4CAE</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_587D4CAE</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_587D4CAE</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.919" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.06496" z="-11.8077" />
+   <bbMax x="1.77165" y="4.06496" z="11.8077" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.6129" />
+   <hdTextureDist value="89.1895" />
+   <name>hash_4D9B36EA</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_4D9B36EA</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_4D9B36EA</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.919" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.06496" z="-11.8077" />
+   <bbMax x="1.77165" y="4.06496" z="11.8077" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.6129" />
+   <hdTextureDist value="89.1895" />
+   <name>hash_37E00B74</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_37E00B74</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_37E00B74</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.919" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.06496" z="-11.8077" />
+   <bbMax x="1.77165" y="4.06496" z="11.8077" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.6129" />
+   <hdTextureDist value="89.1895" />
+   <name>hash_FAAB9108</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FAAB9108</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_FAAB9108</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.919" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.77165" y="-4.06496" z="-11.8077" />
+   <bbMax x="1.77165" y="4.06496" z="11.8077" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.6129" />
+   <hdTextureDist value="89.1895" />
+   <name>hash_C0C4FE6B</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_C0C4FE6B</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_C0C4FE6B</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.237" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.4192" y="-4.45329" z="-10.9449" />
+   <bbMax x="3.58423" y="3.48783" z="10.9449" />
+   <bsCentre x="0.0825198" y="-0.482731" z="0" />
+   <bsRadius value="12.158" />
+   <hdTextureDist value="88.6778" />
+   <name>hash_CA33A179</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_CA33A179</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_CA33A179</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.237" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.4192" y="-4.45329" z="-10.9449" />
+   <bbMax x="3.58423" y="3.48783" z="10.9449" />
+   <bsCentre x="0.0825198" y="-0.482731" z="0" />
+   <bsRadius value="12.158" />
+   <hdTextureDist value="88.6778" />
+   <name>hash_C7E39CD9</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_C7E39CD9</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_C7E39CD9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.237" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.4192" y="-4.45329" z="-10.9449" />
+   <bbMax x="3.58423" y="3.48783" z="10.9449" />
+   <bsCentre x="0.0825198" y="-0.482731" z="0" />
+   <bsRadius value="12.158" />
+   <hdTextureDist value="88.6778" />
+   <name>hash_CE982A46</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_CE982A46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_CE982A46</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.237" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.4192" y="-4.45329" z="-10.9449" />
+   <bbMax x="3.58423" y="3.48783" z="10.9449" />
+   <bsCentre x="0.0825198" y="-0.482731" z="0" />
+   <bsRadius value="12.158" />
+   <hdTextureDist value="88.6778" />
+   <name>hash_BE098929</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_BE098929</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_BE098929</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.237" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.4192" y="-4.45329" z="-10.9449" />
+   <bbMax x="3.58423" y="3.48783" z="10.9449" />
+   <bsCentre x="0.0825198" y="-0.482731" z="0" />
+   <bsRadius value="12.158" />
+   <hdTextureDist value="88.6778" />
+   <name>hash_83081323</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_83081323</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_83081323</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="118.237" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.4192" y="-4.45329" z="-10.9449" />
+   <bbMax x="3.58423" y="3.48783" z="10.9449" />
+   <bsCentre x="0.0825198" y="-0.482731" z="0" />
+   <bsRadius value="12.158" />
+   <hdTextureDist value="88.6778" />
+   <name>hash_69925007</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_69925007</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_69925007</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.78" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.3975" y="-3.56916" z="-10.0432" />
+   <bbMax x="3.3975" y="3.56916" z="10.0432" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.1869" />
+   <hdTextureDist value="87.5853" />
+   <name>hash_B1DAF42C</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_B1DAF42C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_B1DAF42C</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.78" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.3975" y="-3.56916" z="-10.0432" />
+   <bbMax x="3.3975" y="3.56916" z="10.0432" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.1869" />
+   <hdTextureDist value="87.5853" />
+   <name>hash_9C1DC8B2</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_9C1DC8B2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_9C1DC8B2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.78" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.3975" y="-3.56916" z="-10.0432" />
+   <bbMax x="3.3975" y="3.56916" z="10.0432" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.1869" />
+   <hdTextureDist value="87.5853" />
+   <name>hash_D668BD43</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_D668BD43</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_D668BD43</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.78" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.3975" y="-3.56916" z="-10.0432" />
+   <bbMax x="3.3975" y="3.56916" z="10.0432" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.1869" />
+   <hdTextureDist value="87.5853" />
+   <name>hash_C0E6923F</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_C0E6923F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_C0E6923F</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.78" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.3975" y="-3.56916" z="-10.0432" />
+   <bbMax x="3.3975" y="3.56916" z="10.0432" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.1869" />
+   <hdTextureDist value="87.5853" />
+   <name>hash_F8DA8226</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F8DA8226</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F8DA8226</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.78" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.3975" y="-3.56916" z="-10.0432" />
+   <bbMax x="3.3975" y="3.56916" z="10.0432" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="11.1869" />
+   <hdTextureDist value="87.5853" />
+   <name>hash_9D6737B0</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_9D6737B0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_9D6737B0</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.517" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.27766" y="-5.77123" z="-11.437" />
+   <bbMax x="2.27766" y="5.77123" z="11.437" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="13.0115" />
+   <hdTextureDist value="89.638" />
+   <name>hash_1E206141</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1E206141</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_1E206141</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.517" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.27766" y="-5.77123" z="-11.437" />
+   <bbMax x="2.27766" y="5.77123" z="11.437" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="13.0115" />
+   <hdTextureDist value="89.638" />
+   <name>hash_1CEE5EDD</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1CEE5EDD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_1CEE5EDD</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.517" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.27766" y="-5.77123" z="-11.437" />
+   <bbMax x="2.27766" y="5.77123" z="11.437" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="13.0115" />
+   <hdTextureDist value="89.638" />
+   <name>hash_CB533BA8</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_CB533BA8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_CB533BA8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.517" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.27766" y="-5.77123" z="-11.437" />
+   <bbMax x="2.27766" y="5.77123" z="11.437" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="13.0115" />
+   <hdTextureDist value="89.638" />
+   <name>hash_B96817D2</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_B96817D2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_B96817D2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.517" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.27766" y="-5.77123" z="-11.437" />
+   <bbMax x="2.27766" y="5.77123" z="11.437" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="13.0115" />
+   <hdTextureDist value="89.638" />
+   <name>hash_E7DAF4B7</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_E7DAF4B7</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_E7DAF4B7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="119.517" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.27766" y="-5.77123" z="-11.437" />
+   <bbMax x="2.27766" y="5.77123" z="11.437" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="13.0115" />
+   <hdTextureDist value="89.638" />
+   <name>hash_74AA6633</name>
+   <textureDictionary>hash_2219A6AF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_74AA6633</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_74AA6633</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_1B9FED8D</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

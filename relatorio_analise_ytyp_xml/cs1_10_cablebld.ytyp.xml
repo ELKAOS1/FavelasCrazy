@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.9160156" y="-11.9794922" z="-8.432129" />
+   <bbMax x="29.027832" y="18.3256836" z="21.2055664" />
+   <bsCentre x="5.555908" y="3.1730957" z="6.38671875" />
+   <bsRadius value="31.6248379" />
+   <hdTextureDist value="100" />
+   <name>cs1_10_cablebld</name>
+   <textureDictionary>cs1_10_cablebld</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_DF8FFAFF</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_80E22257</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>cs1_10_cablebld</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

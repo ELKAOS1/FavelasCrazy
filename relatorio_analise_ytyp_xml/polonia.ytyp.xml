@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="105.189" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.19622" y="-1.0093" z="-0.826079" />
+   <bbMax x="2.2124" y="1.0093" z="0.826079" />
+   <bsCentre x="-0.99191" y="0" z="0" />
+   <bsRadius value="3.45958" />
+   <hdTextureDist value="78.892" />
+   <name>hash_3AF0F8C2</name>
+   <textureDictionary>hash_0A595A87</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_3AF0F8C2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_3AF0F8C2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.154" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.9685" y="-0.726331" z="-0.137795" />
+   <bbMax x="1.9685" y="0.726331" z="0.137795" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="2.10275" />
+   <hdTextureDist value="77.3656" />
+   <name>hash_EC870A48</name>
+   <textureDictionary>hash_0A595A87</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_EC870A48</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_EC870A48</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="110.368" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.65848" y="-4.56693" z="-2.28346" />
+   <bbMax x="4.65847" y="4.56693" z="2.28346" />
+   <bsCentre x="-2.4E-07" y="0" z="0" />
+   <bsRadius value="6.91176" />
+   <hdTextureDist value="82.7757" />
+   <name>hash_FBAE0C9D</name>
+   <textureDictionary>hash_C677F375</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FBAE0C9D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_FBAE0C9D</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_58EE62DA</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

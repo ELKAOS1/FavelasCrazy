@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="101.654" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.922835" y="-0.0614173" z="-0.600394" />
+   <bbMax x="0.922835" y="0.0614173" z="0.600394" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.10266" />
+   <hdTextureDist value="76.2405" />
+   <name>hash_ED3B0A02</name>
+   <textureDictionary>hash_ED3B0A02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_ED3B0A02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_ED3B0A02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="109.917" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.66535" y="-1.5748" z="-4.41196" />
+   <bbMax x="4.66535" y="1.5748" z="4.41196" />
+   <bsCentre x="2.4E-07" y="0" z="0" />
+   <bsRadius value="6.61143" />
+   <hdTextureDist value="82.4379" />
+   <name>hash_2288007A</name>
+   <textureDictionary>hash_2288007A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_2288007A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_2288007A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="110.074" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.66535" y="-1.5748" z="-4.56693" />
+   <bbMax x="4.66535" y="1.5748" z="4.56693" />
+   <bsCentre x="2.4E-07" y="0" z="0" />
+   <bsRadius value="6.71583" />
+   <hdTextureDist value="82.5553" />
+   <name>hash_58D16D0C</name>
+   <textureDictionary>hash_58D16D0C</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_58D16D0C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_58D16D0C</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="107.556" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.984252" y="-2.46063" z="-4.28366" />
+   <bbMax x="0.984252" y="2.46063" z="4.28366" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="5.03718" />
+   <hdTextureDist value="80.6668" />
+   <name>hash_70329BB1</name>
+   <textureDictionary>hash_70329BB1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_70329BB1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_70329BB1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="107.556" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.984252" y="-2.46063" z="-4.28366" />
+   <bbMax x="0.984252" y="2.46063" z="4.28366" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="5.03718" />
+   <hdTextureDist value="80.6668" />
+   <name>hash_00ACBCA7</name>
+   <textureDictionary>hash_00ACBCA7</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_00ACBCA7</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_00ACBCA7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="107.556" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.984252" y="-2.46063" z="-4.28366" />
+   <bbMax x="0.984252" y="2.46063" z="4.28366" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="5.03718" />
+   <hdTextureDist value="80.6668" />
+   <name>hash_43E4431D</name>
+   <textureDictionary>hash_43E4431D</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_43E4431D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_43E4431D</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_70329BB1</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

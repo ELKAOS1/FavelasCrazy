@@ -1,0 +1,749 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_6E284D26</name>
+   <textureDictionary>hash_6E284D26</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_6E284D26</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_6BBE0732</name>
+   <textureDictionary>hash_6BBE0732</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_6BBE0732</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_7A81A4B9</name>
+   <textureDictionary>hash_7A81A4B9</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_7A81A4B9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_883B402C</name>
+   <textureDictionary>hash_883B402C</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_883B402C</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_3273149D</name>
+   <textureDictionary>hash_3273149D</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_3273149D</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_4034B020</name>
+   <textureDictionary>hash_4034B020</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_4034B020</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_673AFE2C</name>
+   <textureDictionary>hash_673AFE2C</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_673AFE2C</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_E5717A97</name>
+   <textureDictionary>hash_E5717A97</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_E5717A97</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_75B080EA</name>
+   <textureDictionary>hash_75B080EA</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_75B080EA</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_E2B15AEE</name>
+   <textureDictionary>hash_E2B15AEE</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_E2B15AEE</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_F46BFE63</name>
+   <textureDictionary>hash_F46BFE63</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F46BFE63</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.000327" y="-0.1601032" z="-0.0136931" />
+   <bbMax x="-0.0003266" y="1E-07" z="2.310388" />
+   <bsCentre x="-1.000327" y="-0.0800515" z="1.148347" />
+   <bsRadius value="1.53517" />
+   <hdTextureDist value="5000" />
+   <name>hash_BF3493F5</name>
+   <textureDictionary>hash_BF3493F5</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_0AE6D628</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_BF3493F5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.2726259" y="-9.230039" z="-64.7311" />
+   <bbMax x="25.36055" y="9.188431" z="1.62812" />
+   <bsCentre x="12.54396" y="-0.0208044" z="-31.55149" />
+   <bsRadius value="36.7418" />
+   <hdTextureDist value="5000" />
+   <name>hash_7973C206</name>
+   <textureDictionary>hash_7973C206</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_7973C206</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.41356" y="-9.230039" z="-64.46614" />
+   <bbMax x="0.2911787" y="9.188431" z="1.634675" />
+   <bsCentre x="-12.56119" y="-0.0208044" z="-31.41573" />
+   <bsRadius value="36.6377" />
+   <hdTextureDist value="5000" />
+   <name>hash_97EBFEF6</name>
+   <textureDictionary>hash_7973C206</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_97EBFEF6</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.1298714" y="-12.36564" z="-64.70097" />
+   <bbMax x="28.51044" y="10.5222" z="1.62812" />
+   <bsCentre x="14.19028" y="-0.9217224" z="-31.53643" />
+   <bsRadius value="37.8935" />
+   <hdTextureDist value="5000" />
+   <name>hash_83CFD6BA</name>
+   <textureDictionary>hash_7973C206</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_83CFD6BA</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.2726259" y="-9.230039" z="-64.7311" />
+   <bbMax x="25.36055" y="9.188431" z="1.62812" />
+   <bsCentre x="12.54396" y="-0.0208044" z="-31.55149" />
+   <bsRadius value="36.7418" />
+   <hdTextureDist value="5000" />
+   <name>hash_935575C5</name>
+   <textureDictionary>hash_7973C206</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_935575C5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.41356" y="-9.230039" z="-64.46614" />
+   <bbMax x="0.2911787" y="9.188431" z="1.634675" />
+   <bsCentre x="-12.56119" y="-0.0208044" z="-31.41573" />
+   <bsRadius value="36.6377" />
+   <hdTextureDist value="5000" />
+   <name>hash_A1091130</name>
+   <textureDictionary>hash_7973C206</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A1091130</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-100.198" y="-17.8793" z="-64.7311" />
+   <bbMax x="100.198" y="17.8793" z="0.8689691" />
+   <bsCentre x="-7.6E-06" y="0" z="-31.93107" />
+   <bsRadius value="106.935" />
+   <hdTextureDist value="5000" />
+   <name>hash_C0AC539A</name>
+   <textureDictionary>hash_7973C206</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_C0AC539A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.89362" y="-26.00494" z="-0.1001401" />
+   <bbMax x="24.89362" y="26.00494" z="0.1001406" />
+   <bsCentre x="0" y="0" z="2E-07" />
+   <bsRadius value="35.9994" />
+   <hdTextureDist value="5000" />
+   <name>hash_232A594B</name>
+   <textureDictionary>hash_232A594B</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_232A594B</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.89362" y="-26.00494" z="-0.1001401" />
+   <bbMax x="24.89362" y="26.00494" z="0.1001406" />
+   <bsCentre x="0" y="0" z="2E-07" />
+   <bsRadius value="35.9994" />
+   <hdTextureDist value="5000" />
+   <name>hash_34E7FCC6</name>
+   <textureDictionary>hash_232A594B</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_34E7FCC6</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.89362" y="-26.00494" z="-0.1001401" />
+   <bbMax x="24.89362" y="26.00494" z="0.1001406" />
+   <bsCentre x="0" y="0" z="2E-07" />
+   <bsRadius value="35.9994" />
+   <hdTextureDist value="5000" />
+   <name>hash_D1F036D8</name>
+   <textureDictionary>hash_232A594B</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_D1F036D8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.5413" y="-94.31958" z="-0.1004076" />
+   <bbMax x="24.5413" y="94.31958" z="0.100408" />
+   <bsCentre x="0" y="0" z="2E-07" />
+   <bsRadius value="97.4601" />
+   <hdTextureDist value="5000" />
+   <name>hash_A443DB7C</name>
+   <textureDictionary>hash_232A594B</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_A443DB7C</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.89362" y="-26.00494" z="-0.1001401" />
+   <bbMax x="24.89362" y="26.00494" z="0.1001406" />
+   <bsCentre x="0" y="0" z="2E-07" />
+   <bsRadius value="35.9994" />
+   <hdTextureDist value="5000" />
+   <name>hash_DB16C925</name>
+   <textureDictionary>hash_232A594B</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_DB16C925</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.5413" y="-94.31958" z="-0.1004076" />
+   <bbMax x="24.5413" y="48.34461" z="0.100408" />
+   <bsCentre x="0" y="-22.98749" z="2E-07" />
+   <bsRadius value="75.4358" />
+   <hdTextureDist value="5000" />
+   <name>hash_BFAF9257</name>
+   <textureDictionary>hash_232A594B</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_BFAF9257</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.21094" y="-20.20019" z="-5.778808" />
+   <bbMax x="19.21143" y="20.20019" z="5.778808" />
+   <bsCentre x="0.000246" y="0" z="0" />
+   <bsRadius value="28.4695" />
+   <hdTextureDist value="5000" />
+   <name>hash_C2A18805</name>
+   <textureDictionary>hash_C2A18805</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_C2A18805</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.5413" y="-94.31958" z="-0.1004076" />
+   <bbMax x="24.5413" y="48.34461" z="0.100408" />
+   <bsCentre x="0" y="-22.98749" z="2E-07" />
+   <bsRadius value="75.4358" />
+   <hdTextureDist value="5000" />
+   <name>hash_88ECA4CE</name>
+   <textureDictionary>hash_88ECA4CE</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_88ECA4CE</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.5413" y="-94.31958" z="-0.1004076" />
+   <bbMax x="24.5413" y="48.34461" z="0.100408" />
+   <bsCentre x="0" y="-22.98749" z="2E-07" />
+   <bsRadius value="75.4358" />
+   <hdTextureDist value="5000" />
+   <name>hash_5B2A494A</name>
+   <textureDictionary>hash_5B2A494A</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_5B2A494A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-30.9484" y="-24.89363" z="-22.99257" />
+   <bbMax x="30.9484" y="24.89363" z="22.99257" />
+   <bsCentre x="0" y="-1.9E-06" z="1.9E-06" />
+   <bsRadius value="45.8929" />
+   <hdTextureDist value="5000" />
+   <name>hash_B6817FF7</name>
+   <textureDictionary>hash_232A594B</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_B6817FF7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-55.91552" y="-55.83238" z="-25.67621" />
+   <bbMax x="55.91553" y="55.83238" z="25.67621" />
+   <bsCentre x="3.8E-06" y="0" z="0" />
+   <bsRadius value="83.0847" />
+   <hdTextureDist value="5000" />
+   <name>hash_C244142C</name>
+   <textureDictionary>hash_232A594B</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_C244142C</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-70.61911" y="-63.9483" z="-0.9949284" />
+   <bbMax x="70.61911" y="63.9483" z="33.35663" />
+   <bsCentre x="0" y="0" z="16.18085" />
+   <bsRadius value="96.8063" />
+   <hdTextureDist value="5000" />
+   <name>hash_C6623729</name>
+   <textureDictionary>hash_C6623729</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_C6623729</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.55524" y="-20.74113" z="-0.0200558" />
+   <bbMax x="17.55524" y="20.74113" z="73.47359" />
+   <bsCentre x="0" y="0" z="36.72677" />
+   <bsRadius value="45.7024" />
+   <hdTextureDist value="5000" />
+   <name>hash_56BDF0EB</name>
+   <textureDictionary>hash_56BDF0EB</textureDictionary>
+   <clipDictionary>sr_mp_specraces_tubes_stripes</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_helipad2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_56BDF0EB</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.654167" y="-26.08192" z="-13.14527" />
+   <bbMax x="50.5349" y="25.41684" z="13.14868" />
+   <bsCentre x="23.44036" y="-0.3325405" z="0.0017052" />
+   <bsRadius value="39.6231" />
+   <hdTextureDist value="75" />
+   <name>hash_311A5639</name>
+   <textureDictionary>ap1_02_trm</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_311A5639</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_311A5639</name>
+     <offsetPosition x="23.51074" y="-47.15601" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="0.9762959" w="0.21644" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_311A5639</name>
+     <offsetPosition x="18.2865" y="-44.63941" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="0.9762959" w="0.21644" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_311A5639</name>
+     <offsetPosition x="13.61987" y="-41.62817" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="0.9543059" w="0.298832" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_311A5639</name>
+     <offsetPosition x="46.64905" y="-2.199951" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="-0.298832" w="0.9543059" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_311A5639</name>
+     <offsetPosition x="36.75818" y="3.327393" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="-0.21644" w="0.976296" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_311A5639</name>
+     <offsetPosition x="41.98242" y="0.810791" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="-0.21644" w="0.976296" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-48.30967" y="-34.72286" z="-13.14868" />
+   <bbMax x="-0.9744416" y="34.72286" z="12.78833" />
+   <bsCentre x="-24.64205" y="0" z="-0.1801748" />
+   <bsRadius value="43.9774" />
+   <hdTextureDist value="75" />
+   <name>hash_FC28EC57</name>
+   <textureDictionary>ap1_02_trm</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_FC28EC57</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_FC28EC57</name>
+     <offsetPosition x="23.51074" y="-47.15601" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="0.9762959" w="0.21644" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_FC28EC57</name>
+     <offsetPosition x="18.2865" y="-44.63941" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="0.9762959" w="0.21644" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_FC28EC57</name>
+     <offsetPosition x="13.61987" y="-41.62817" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="0.9543059" w="0.298832" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_FC28EC57</name>
+     <offsetPosition x="46.64905" y="-2.199951" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="-0.298832" w="0.9543059" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_FC28EC57</name>
+     <offsetPosition x="36.75818" y="3.327393" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="-0.21644" w="0.976296" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_FC28EC57</name>
+     <offsetPosition x="41.98242" y="0.810791" z="-4.687504" />
+     <offsetRotation x="0" y="0" z="-0.21644" w="0.976296" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name />
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

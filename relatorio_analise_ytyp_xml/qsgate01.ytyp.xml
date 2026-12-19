@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="103.156" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.106934" y="-1.49658" z="-1.4751" />
+   <bbMax x="0.106934" y="1.49658" z="1.4751" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="2.10407" />
+   <hdTextureDist value="77.3671" />
+   <name>hash_F25FD674</name>
+   <textureDictionary>hei_heist_dlc_police_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F25FD674</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_F25FD674</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="105.609" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.23291" y="-1.54883" z="-1.57617" />
+   <bbMax x="4.74414" y="1.65625" z="1.57617" />
+   <bsCentre x="1.75561" y="0.053711" z="0" />
+   <bsRadius value="3.73948" />
+   <hdTextureDist value="79.2069" />
+   <name>hash_0B448841</name>
+   <textureDictionary>hei_heist_dlc_police_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_0B448841</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_0B448841</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hash_F25FD674</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120.612" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.89817" y="-10.5502" z="-3.52856" />
+   <bbMax x="8.23497" y="10.5501" z="3.52856" />
+   <bsCentre x="0.1684" y="-5.436E-05" z="0" />
+   <bsRadius value="13.7414" />
+   <hdTextureDist value="90.4591" />
+   <name>hash_E81A0D10</name>
+   <textureDictionary>ch3_11</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_E81A0D10</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_E81A0D10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="116.088" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.7919" y="-1.99969" z="-9.831" />
+   <bbMax x="3.79187" y="1.99969" z="9.831" />
+   <bsCentre x="-1.526E-05" y="0" z="-4.8E-07" />
+   <bsRadius value="10.725" />
+   <hdTextureDist value="87.0656" />
+   <name>hash_C32C1A82</name>
+   <textureDictionary>hash_39CF10BC</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_C32C1A82</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_C32C1A82</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.833109" y="-0.117845" z="-2.981441" />
+   <bbMax x="3.387659" y="0.28981" z="3.138343" />
+   <bsCentre x="0.277275" y="0.08598252" z="0.07845103" />
+   <bsRadius value="4.367907" />
+   <hdTextureDist value="5000" />
+   <name>hash_AD87B222</name>
+   <textureDictionary>sr_mp_spec_races_sign</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>mp_specraces_signs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_AD87B222</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="3000" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-3155.634" y="-3155.633" z="-1255" />
+   <bbMax x="315.634" y="315.6335" z="1255" />
+   <bsCentre x="0.00014116" y="3.817E-05" z="9.5E-07" />
+   <bsRadius value="214.933" />
+   <hdTextureDist value="8000" />
+   <name>hash_B4C686EB</name>
+   <textureDictionary>stt_mp_stunt_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>mp_stunt_track</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hash_B4C686EB</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>hash_B4C686EB</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_100CD59E</settings>
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>hash_E81A0D10</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>
