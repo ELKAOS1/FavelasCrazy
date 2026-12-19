@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapData>
+ <name>sapo5</name>
+ <parent />
+ <flags value="0" />
+ <contentFlags value="0" />
+ <streamingExtentsMin x="3.40282347E+38" y="3.40282347E+38" z="3.40282347E+38" />
+ <streamingExtentsMax x="-3.40282347E+38" y="-3.40282347E+38" z="-3.40282347E+38" />
+ <entitiesExtentsMin x="3.40282347E+38" y="3.40282347E+38" z="3.40282347E+38" />
+ <entitiesExtentsMax x="-3.40282347E+38" y="-3.40282347E+38" z="-3.40282347E+38" />
+ <entities />
+ <containerLods itemType="rage__fwContainerLodDef" />
+ <boxOccluders itemType="BoxOccluder" />
+ <occludeModels itemType="OccludeModel" />
+ <physicsDictionaries />
+ <instancedData>
+  <ImapLink />
+  <PropInstanceList itemType="rage__fwPropInstanceListDef" />
+  <GrassInstanceList itemType="rage__fwGrassInstanceListDef" />
+ </instancedData>
+ <timeCycleModifiers itemType="CTimeCycleModifier" />
+ <carGenerators itemType="CCarGen" />
+ <LODLightsSOA>
+  <direction itemType="FloatXYZ" />
+  <falloff />
+  <falloffExponent />
+  <timeAndStateFlags />
+  <hash />
+  <coneInnerAngle />
+  <coneOuterAngleOrCapExt />
+  <coronaIntensity />
+ </LODLightsSOA>
+ <DistantLODLightsSOA>
+  <position itemType="FloatXYZ" />
+  <RGBI />
+  <numStreetLights value="0" />
+  <category value="0" />
+ </DistantLODLightsSOA>
+ <block>
+  <version value="0" />
+  <flags value="0" />
+  <name>sapo5</name>
+  <exportedBy>CodeWalker</exportedBy>
+  <owner></owner>
+  <time>19 dezembro 2026 00:11</time>
+ </block>
+</CMapData>
