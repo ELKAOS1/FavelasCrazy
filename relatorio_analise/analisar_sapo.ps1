@@ -97,7 +97,7 @@ foreach ($file in $ytypXmlFiles) {
 
     $ytypRecords.Add([pscustomobject]@{
         File = $file
-        RuntimeName = $file.Name -replace '\.xml$',''
+        RuntimeName = $file.BaseName
         RootName = $rootName
         Definitions = $defs
         DirectHits = $directHits
@@ -243,7 +243,7 @@ foreach ($path in $keepAssets.Values) {
 }
 $usedAssetRows | Sort-Object Path | Export-Csv -NoTypeInformation -Encoding UTF8 (Join-Path $outDir "sapo_assets_usados.csv")
 
-$allYtypFiles = Get-ChildItem -Path (Join-Path $root "MixCommunity_Favela1"),(Join-Path $root "MixCommunity_Favela2") -Recurse -File -Filter "*.ytyp"
+$allYtypFiles = Get-ChildItem -Path (Join-Path $root "MixCommunity_Favela1/stream/favelas") -File -Filter "*.ytyp"
 $ytypCandidates = @($allYtypFiles | Where-Object { !$keepYtypNames.ContainsKey($_.Name.ToLowerInvariant()) })
 $ytypCandidates | ForEach-Object { $_.FullName.Substring($root.Length + 1).Replace("\","/") } |
     Sort-Object | Set-Content -Encoding UTF8 (Join-Path $outDir "sapo_ytyp_candidatos_revisar.txt")
