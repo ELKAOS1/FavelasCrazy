@@ -314,6 +314,11 @@ foreach ($ext in $extensions) {
 }
 $summary | Export-Csv -NoTypeInformation -Encoding UTF8 (Join-Path $outDir "sapo_resumo_por_extensao.csv")
 
+$requiredDefinitionCount = 0
+foreach ($record in $keepYtyp.Values) {
+    $requiredDefinitionCount += @($record.Definitions | Where-Object { $neededArchetypes.ContainsKey($_.Name) }).Count
+}
+
 $allSapoPlacements = ($mapSummary | Measure-Object -Property Placements -Sum).Sum
 $allArchetypes = $usedArchetypes.Count
 $ytypDirect = @($ytypRecords | Where-Object { $_.DirectHits.Count -gt 0 }).Count
@@ -331,7 +336,7 @@ $lines.Add("Archetypes sem definicao encontrada nos YTYPs exportados: $($missing
 $lines.Add("YTYPs XML exportados analisados: $($ytypXmlFiles.Count)")
 $lines.Add("YTYPs com archetype usado diretamente: $ytypDirect")
 $lines.Add("YTYPs preservados (diretos + dependencias declaradas): $($keepYtyp.Count)")
-$lines.Add("Definicoes YTYP necessarias contabilizadas: $(($keepYtyp.Values | ForEach-Object { @($_.Definitions | Where-Object { $neededArchetypes.ContainsKey($_.Name) }).Count } | Measure-Object -Sum).Sum)")
+$lines.Add("Definicoes YTYP necessarias contabilizadas: $requiredDefinitionCount")
 $lines.Add("YTYPs candidatos a revisao: $($ytypCandidates.Count)")
 $lines.Add("Assets analisados: $($assetFiles.Count)")
 $lines.Add("Assets identificados como usados: $($usedAssetRows.Count)")
@@ -358,7 +363,7 @@ Write-Host "ANALISE CONCLUIDA" -ForegroundColor Green
 Write-Host "YMAP archetypes unicos: $allArchetypes"
 Write-Host "YTYPs com correspondencia: $ytypDirect"
 Write-Host "YTYPs preservados: $($keepYtyp.Count)"
-Write-Host "Definicoes YTYP necessarias: $(($keepYtyp.Values | ForEach-Object { @($_.Definitions | Where-Object { $neededArchetypes.ContainsKey($_.Name) }).Count } | Measure-Object -Sum).Sum)"
+Write-Host "Definicoes YTYP necessarias: $requiredDefinitionCount"
 Write-Host "Archetypes sem YTYP correspondente: $($missingYmapArchetypes.Count)"
 Write-Host "Assets a manter: $($usedAssetRows.Count)"
 Write-Host ("Assets candidatos a revisao: {0} ({1} MB)" -f $assetCandidates.Count,[math]::Round($candidateAssetBytes/1000000,2))
