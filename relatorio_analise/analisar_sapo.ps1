@@ -139,6 +139,11 @@ foreach ($record in $ytypRecords) {
 }
 
 # Fecho transitivo simples das dependencias declaradas nos YTYPs.
+# neededArchetypes começa com os archetypes dos mapas e recebe apenas os
+# archetypes explicitamente citados nas dependencias dos YTYPs.
+$neededArchetypes = @{}
+foreach ($archetype in $usedArchetypes.Keys) { $neededArchetypes[$archetype] = $true }
+
 $keepYtyp = @{}
 $queue = New-Object System.Collections.Queue
 foreach ($record in $ytypRecords) {
@@ -155,7 +160,10 @@ while ($queue.Count -gt 0) {
     foreach ($dep in $record.Dependencies) {
         $related = @()
         if ($recordsByRoot.ContainsKey($dep)) { $related += @($recordsByRoot[$dep]) }
-        if ($recordsByName.ContainsKey($dep)) { $related += @($recordsByName[$dep]) }
+        if ($recordsByName.ContainsKey($dep)) {
+            $neededArchetypes[$dep] = $true
+            $related += @($recordsByName[$dep])
+        }
         foreach ($candidate in $related) {
             $key = $candidate.File.FullName.ToLowerInvariant()
             if (!$keepYtyp.ContainsKey($key)) {
@@ -175,6 +183,7 @@ foreach ($record in $keepYtyp.Values) {
         RuntimeYtyp = $record.RuntimeName
         ArchetypesMatched = ($record.DirectHits -join ";")
         DefinitionsInsideFile = $record.Definitions.Count
+        DefinitionsRequired = @($record.Definitions | Where-Object { $neededArchetypes.ContainsKey($_.Name) }).Count
         Dependencies = ($record.Dependencies -join ";")
     })
 }
@@ -238,14 +247,17 @@ foreach ($archetype in $usedArchetypes.Keys) {
     Add-AssetReference $archetype @(".ydr", ".ydd", ".yft") "YMAP archetype"
 }
 
-# Depois, preserva as dependencias de todas as definicoes dentro dos YTYPs usados.
+# Depois, preserva somente as dependencias das definicoes realmente necessarias:
+# archetypes colocados nos mapas + archetypes citados explicitamente por dependencias.
+# NAO marca todos os modelos de um YTYP apenas porque uma definicao daquele arquivo foi usada.
 foreach ($record in $keepYtyp.Values) {
     foreach ($def in $record.Definitions) {
-        Add-AssetReference $def.AssetName @(".ydr", ".ydd", ".yft") ("YTYP " + $record.RuntimeName + " assetName")
-        Add-AssetReference $def.TextureDictionary @(".ytd") ("YTYP " + $record.RuntimeName + " textureDictionary")
-        Add-AssetReference $def.PhysicsDictionary @(".ybn") ("YTYP " + $record.RuntimeName + " physicsDictionary")
-        Add-AssetReference $def.ClipDictionary @(".ycd") ("YTYP " + $record.RuntimeName + " clipDictionary")
-        Add-AssetReference $def.DrawableDictionary @(".ydr", ".ydd", ".yft") ("YTYP " + $record.RuntimeName + " drawableDictionary")
+        if (!$neededArchetypes.ContainsKey($def.Name)) { continue }
+        Add-AssetReference $def.AssetName @(".ydr", ".ydd", ".yft") ("YTYP " + $record.RuntimeName + " assetName [" + $def.Name + "]")
+        Add-AssetReference $def.TextureDictionary @(".ytd") ("YTYP " + $record.RuntimeName + " textureDictionary [" + $def.Name + "]")
+        Add-AssetReference $def.PhysicsDictionary @(".ybn") ("YTYP " + $record.RuntimeName + " physicsDictionary [" + $def.Name + "]")
+        Add-AssetReference $def.ClipDictionary @(".ycd") ("YTYP " + $record.RuntimeName + " clipDictionary [" + $def.Name + "]")
+        Add-AssetReference $def.DrawableDictionary @(".ydr", ".ydd", ".yft") ("YTYP " + $record.RuntimeName + " drawableDictionary [" + $def.Name + "]")
     }
 }
 
@@ -318,7 +330,8 @@ $lines.Add("Archetypes unicos nos mapas: $allArchetypes")
 $lines.Add("Archetypes sem definicao encontrada nos YTYPs exportados: $($missingYmapArchetypes.Count)")
 $lines.Add("YTYPs XML exportados analisados: $($ytypXmlFiles.Count)")
 $lines.Add("YTYPs com archetype usado diretamente: $ytypDirect")
-$lines.Add("YTYPs preservados incluindo dependencias: $($keepYtyp.Count)")
+$lines.Add("YTYPs preservados (diretos + dependencias declaradas): $($keepYtyp.Count)")
+$lines.Add("Definicoes YTYP necessarias contabilizadas: $(($keepYtyp.Values | ForEach-Object { @($_.Definitions | Where-Object { $neededArchetypes.ContainsKey($_.Name) }).Count } | Measure-Object -Sum).Sum)")
 $lines.Add("YTYPs candidatos a revisao: $($ytypCandidates.Count)")
 $lines.Add("Assets analisados: $($assetFiles.Count)")
 $lines.Add("Assets identificados como usados: $($usedAssetRows.Count)")
@@ -345,6 +358,7 @@ Write-Host "ANALISE CONCLUIDA" -ForegroundColor Green
 Write-Host "YMAP archetypes unicos: $allArchetypes"
 Write-Host "YTYPs com correspondencia: $ytypDirect"
 Write-Host "YTYPs preservados: $($keepYtyp.Count)"
+Write-Host "Definicoes YTYP necessarias: $(($keepYtyp.Values | ForEach-Object { @($_.Definitions | Where-Object { $neededArchetypes.ContainsKey($_.Name) }).Count } | Measure-Object -Sum).Sum)"
 Write-Host "Archetypes sem YTYP correspondente: $($missingYmapArchetypes.Count)"
 Write-Host "Assets a manter: $($usedAssetRows.Count)"
 Write-Host ("Assets candidatos a revisao: {0} ({1} MB)" -f $assetCandidates.Count,[math]::Round($candidateAssetBytes/1000000,2))
