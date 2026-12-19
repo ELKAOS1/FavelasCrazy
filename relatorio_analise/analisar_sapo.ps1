@@ -60,6 +60,25 @@ for ($i = 1; $i -le 15; $i++) {
     })
 }
 
+# saoi15 e parte do conjunto Sapo, portanto tambem entra na analise.
+$saoiPath = Join-Path $root "saoi15.ymap.xml"
+if (!(Test-Path $saoiPath)) { throw "XML complementar do conjunto Sapo ausente: $saoiPath" }
+[xml]$saoiDoc = Get-Content -LiteralPath $saoiPath -Raw -Encoding UTF8
+$saoiNodes = $saoiDoc.SelectNodes("//*[local-name()='archetypeName']")
+$saoiUnique = @{}
+foreach ($node in $saoiNodes) {
+    $value = $node.InnerText.Trim().ToLowerInvariant()
+    if ($value) {
+        $usedArchetypes[$value] = $true
+        $saoiUnique[$value] = $true
+    }
+}
+$mapSummary.Add([pscustomobject]@{
+    Map = "saoi15 (Sapo)"
+    Placements = $saoiNodes.Count
+    UniqueArchetypes = $saoiUnique.Count
+})
+
 $usedArchetypes.Keys | Sort-Object | Set-Content -Encoding UTF8 (Join-Path $outDir "sapo_archetypes.txt")
 
 # 2) Le todos os YTYPs exportados e identifica definicoes usadas pelos mapas.

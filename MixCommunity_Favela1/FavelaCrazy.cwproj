@@ -2,6 +2,7 @@
   <Name>New CodeWalker Project</Name>
   <Version value="1" />
   <YmapFilenames>
+    <Item>stream\saoi15.ymap</Item>
     <Item>stream\sapo1.ymap</Item>
     <Item>stream\sapo10.ymap</Item>
     <Item>stream\sapo11.ymap</Item>
