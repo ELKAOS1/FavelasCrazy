@@ -2,135 +2,6 @@
   <Name>New CodeWalker Project</Name>
   <Version value="1" />
   <YmapFilenames>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_01.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_01b.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_01b_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_01b_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_01b_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_02_critical_3.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_02_strm_14.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_03.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_03_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_04.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_04_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_04_long_9.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_roads.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_roads_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\apa_ch2_roads_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\barao.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\ch2_03.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\ch2_03_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\ch2_04.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\ch2_04_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\ch3_06_long_4.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\cs5_roads_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\fallet-fogueteiro-diratomapper.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\favela.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\favruapl.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_bh1_rd.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_01.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_01_critical_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_01_long_10.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_01_long_11.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_01_long_9.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_05b.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_06c_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_06d_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_06d_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_06d_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_06e.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_06e_strm_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_08.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_09b.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_roadsb_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch1_roadsd_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_06_critical_3.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_06_long_4.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_06_strm_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_08_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_08_long_3.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_08_strm_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_09_critical_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_09_long_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_09_strm_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_10_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_10_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_10_long_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_10_strm_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_11_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_11_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_12_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_13.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_13_critical_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_13_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_13_long_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_ch3_13_strm_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs1_11b.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs1_11b_critical_4.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs1_11b_long_7.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs1_11b_strm_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs1_11b_strm_5.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs2_11_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs2_roads_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs3_03_critical_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs3_04_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs3_05.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs3_08.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs3_08c_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs3_08c_long_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs3_08f_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_cs3_08_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_fwy_04_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_hw1_19_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_hw1_rd.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_hw1_rd_critical_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_hw1_rd_long_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_hw1_rd_strm_6.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_id2_21_c_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_id2_21_g.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_id2_rdb.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_id2_rdb_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_id2_rdb_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_id2_rdb_strm_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_sm_22_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_sm_22_strm_4.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_vb_19_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_vb_33_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\hei_vb_34_strm_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_01_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_01_critical_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_02_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_02_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_02_strm_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_02_strm_5.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_03.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_09_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_14_critical_3.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_14_critical_4.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_14_critical_5.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_14_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_lod.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_roads.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs4_roadsb_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_01_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_03_strm_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_08.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_08a_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_08_critical_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_08_critical_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_08_long_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_08_long_2.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_08_strm_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_08_strm_4.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_09.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_09_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_09_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_09_long_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_10.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_10_long_1.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_10_strm_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\lr_cs6_roads.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\rodo.ymap</Item>
     <Item>..\..\mixcommunity_favela1\stream\saoi15.ymap</Item>
     <Item>..\..\mixcommunity_favela1\stream\sapo1.ymap</Item>
     <Item>..\..\mixcommunity_favela1\stream\sapo10.ymap</Item>
@@ -147,23 +18,6 @@
     <Item>..\..\mixcommunity_favela1\stream\sapo7.ymap</Item>
     <Item>..\..\mixcommunity_favela1\stream\sapo8.ymap</Item>
     <Item>..\..\mixcommunity_favela1\stream\sapo9.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\sp1_01_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\sp1_rd.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\sp1_rd_critical_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\sp1_rd_long_0.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\teleferico.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\tvcasinobranco.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\tvfavcasino.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\xm_hatches_terrain.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\xm_hatch_02_cutscene.ymap</Item>
-    <Item>..\..\mixcommunity_favela1\stream\xm_hatch_closed.ymap</Item>
-    <Item>apa_yacht_grp11_2.ymap</Item>
-    <Item>cs2_11_long_0.ymap</Item>
-    <Item>cs2_11_strm_2.ymap</Item>
-    <Item>hei_cs2_11.ymap</Item>
-    <Item>hei_cs2_11_long_1.ymap</Item>
-    <Item>hei_cs2_11_strm_2.ymap</Item>
-    <Item>racetrack01.ymap</Item>
   </YmapFilenames>
   <YtypFilenames>
     <Item>..\..\mixcommunity_favela1\stream\5m_casa.ytyp</Item>
@@ -998,6 +852,8 @@
     <Item>..\..\mixcommunity_favela1\stream\favelas\vdg_racco.ytyp</Item>
     <Item>..\..\mixcommunity_favela1\stream\favelas\vesp_props.ytyp</Item>
     <Item>..\..\mixcommunity_favela1\stream\favelas\vieladomeio_pls4.ytyp</Item>
+    <Item>caixa.ytyp</Item>
+    <Item>caixadagua.ytyp</Item>
   </YtypFilenames>
   <YbnFilenames>
     <Item>..\..\mixcommunity_favela1\stream\apa_ch2_10_2.ybn</Item>
