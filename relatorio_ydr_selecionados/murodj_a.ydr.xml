@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Drawable>
+ <Name>murodj_a</Name>
+ <BoundingSphereCenter x="0" y="0" z="0" />
+ <BoundingSphereRadius value="2.64901" />
+ <BoundingBoxMin x="-1.968504" y="-0.0590551" z="-1.77165353" />
+ <BoundingBoxMax x="1.968504" y="0.0590551" z="1.77165353" />
+ <LodDistHigh value="9998" />
+ <LodDistMed value="9998" />
+ <LodDistLow value="9998" />
+ <LodDistVlow value="9998" />
+ <FlagsHigh value="1" />
+ <FlagsMed value="0" />
+ <FlagsLow value="0" />
+ <FlagsVlow value="0" />
+ <ShaderGroup>
+  <Shaders>
+   <Item>
+    <Name>default</Name>
+    <FileName>default.sps</FileName>
+    <RenderBucket value="0" />
+    <Parameters>
+     <Item name="DiffuseSampler" type="Texture">
+      <Name>Concrete_Aggregate_Smoke</Name>
+     </Item>
+     <Item name="matMaterialColorScale" type="Vector" x="1" y="0" z="0" w="1" />
+     <Item name="HardAlphaBlend" type="Vector" x="1" y="0" z="0" w="0" />
+     <Item name="useTessellation" type="Vector" x="0" y="0" z="0" w="0" />
+     <Item name="wetnessMultiplier" type="Vector" x="1" y="0" z="0" w="0" />
+     <Item name="globalAnimUV1" type="Vector" x="0" y="1" z="0" w="0" />
+     <Item name="globalAnimUV0" type="Vector" x="1" y="0" z="0" w="0" />
+    </Parameters>
+   </Item>
+   <Item>
+    <Name>default</Name>
+    <FileName>default.sps</FileName>
+    <RenderBucket value="0" />
+    <Parameters>
+     <Item name="DiffuseSampler" type="Texture">
+      <Name>rijolosdj02</Name>
+     </Item>
+     <Item name="matMaterialColorScale" type="Vector" x="1" y="0" z="0" w="1" />
+     <Item name="HardAlphaBlend" type="Vector" x="1" y="0" z="0" w="0" />
+     <Item name="useTessellation" type="Vector" x="0" y="0" z="0" w="0" />
+     <Item name="wetnessMultiplier" type="Vector" x="1" y="0" z="0" w="0" />
+     <Item name="globalAnimUV1" type="Vector" x="0" y="1" z="0" w="0" />
+     <Item name="globalAnimUV0" type="Vector" x="1" y="0" z="0" w="0" />
+    </Parameters>
+   </Item>
+   <Item>
+    <Name>default</Name>
+    <FileName>default.sps</FileName>
+    <RenderBucket value="0" />
+    <Parameters>
+     <Item name="DiffuseSampler" type="Texture">
+      <Name>frente_tijolo</Name>
+     </Item>
+     <Item name="matMaterialColorScale" type="Vector" x="1" y="0" z="0" w="1" />
+     <Item name="HardAlphaBlend" type="Vector" x="1" y="0" z="0" w="0" />
+     <Item name="useTessellation" type="Vector" x="0" y="0" z="0" w="0" />
+     <Item name="wetnessMultiplier" type="Vector" x="1" y="0" z="0" w="0" />
+     <Item name="globalAnimUV1" type="Vector" x="0" y="1" z="0" w="0" />
+     <Item name="globalAnimUV0" type="Vector" x="1" y="0" z="0" w="0" />
+    </Parameters>
+   </Item>
+  </Shaders>
+ </ShaderGroup>
+ <DrawableModelsHigh>
+  <Item>
+   <RenderMask value="255" />
+   <Flags value="0" />
+   <HasSkin value="0" />
+   <BoneIndex value="0" />
+   <Unknown1 value="0" />
+   <Geometries>
+    <Item>
+     <ShaderIndex value="0" />
+     <BoundingBoxMin x="-1.968504" y="-0.0590551" z="-1.77165353" w="0" />
+     <BoundingBoxMax x="1.968504" y="0.0590551" z="1.77165353" w="0" />
+     <VertexBuffer>
+      <Flags value="0" />
+      <Layout type="GTAV1">
+       <Position />
+       <Normal />
+       <Colour0 />
+       <TexCoord0 />
+      </Layout>
+      <Data2>
+       1.968504 0.0590551 -1.77165353   0 0 -1   255 0 0 255   -3.937008 -0.1181102
+       1.968504 -0.0590551 1.77165353   0 0 1   255 0 0 255   3.937008 0
+       -1.968504 0.0590551 1.77165353   0 0 1   255 0 0 255   0 -0.1181102
+       1.968504 -0.0590551 -1.77165353   0 0 -1   255 0 0 255   -3.937008 0
+       1.968504 -0.0590551 1.77165353   0 0 1   255 0 0 255   3.937008 0
+       -1.968504 0.0590551 1.77165353   0 0 1   255 0 0 255   0 -0.1181102
+       -1.968504 -0.0590551 -1.77165353   0 0 -1   255 0 0 255   0 0
+       -1.968504 -0.0590551 1.77165353   0 0 1   255 0 0 255   0 0
+       1.968504 0.0590551 1.77165353   0 0 1   255 0 0 255   3.937008 -0.1181102
+       1.968504 0.0590551 -1.77165353   0 0 -1   255 0 0 255   -3.937008 -0.1181102
+       -1.968504 -0.0590551 -1.77165353   0 0 -1   255 0 0 255   0 0
+       -1.968504 0.0590551 -1.77165353   0 0 -1   255 0 0 255   0 -0.1181102
+      </Data2>
+     </VertexBuffer>
+     <IndexBuffer>
+      <Data>0 6 11 10 9 3 4 5 7 2 1 8</Data>
+     </IndexBuffer>
+    </Item>
+    <Item>
+     <ShaderIndex value="1" />
+     <BoundingBoxMin x="-1.968504" y="-0.0590551" z="-1.77165353" w="0" />
+     <BoundingBoxMax x="1.968504" y="0.0590551" z="1.77165353" w="0" />
+     <VertexBuffer>
+      <Flags value="0" />
+      <Layout type="GTAV1">
+       <Position />
+       <Normal />
+       <Colour0 />
+       <TexCoord0 />
+      </Layout>
+      <Data2>
+       -1.968504 0.0590551 1.77165353   0 1 0   255 0 0 255   1.484252 -1.09055114
+       1.968504 0.0590551 1.77165353   0 1 0   255 0 0 255   -0.484252 -1.09055114
+       -1.968504 0.0590551 -1.77165353   0 1 0   255 0 0 255   1.484252 0.0905512
+       1.968504 -0.0590551 1.77165353   0 -1 0   255 0 0 255   1.484252 -1.09055114
+       1.968504 -0.0590551 -1.77165353   0 -1 0   255 0 0 255   1.484252 0.0905512
+       1.968504 0.0590551 -1.77165353   0 1 0   255 0 0 255   -0.484252 0.0905512
+       -1.968504 0.0590551 1.77165353   0 1 0   255 0 0 255   1.484252 -1.09055114
+       -1.968504 -0.0590551 -1.77165353   0 -1 0   255 0 0 255   -0.484252 0.0905512
+       -1.968504 -0.0590551 1.77165353   0 -1 0   255 0 0 255   -0.484252 -1.09055114
+       -1.968504 -0.0590551 -1.77165353   0 -1 0   255 0 0 255   -0.484252 0.0905512
+       1.968504 -0.0590551 1.77165353   0 -1 0   255 0 0 255   1.484252 -1.09055114
+       1.968504 0.0590551 -1.77165353   0 1 0   255 0 0 255   -0.484252 0.0905512
+      </Data2>
+     </VertexBuffer>
+     <IndexBuffer>
+      <Data>11 0 1 6 5 2 7 3 8 10 9 4</Data>
+     </IndexBuffer>
+    </Item>
+    <Item>
+     <ShaderIndex value="2" />
+     <BoundingBoxMin x="-1.968504" y="-0.0590551" z="-1.77165353" w="0" />
+     <BoundingBoxMax x="1.968504" y="0.0590551" z="1.77165353" w="0" />
+     <VertexBuffer>
+      <Flags value="0" />
+      <Layout type="GTAV1">
+       <Position />
+       <Normal />
+       <Colour0 />
+       <TexCoord0 />
+      </Layout>
+      <Data2>
+       -1.968504 0.0590551 1.77165353   -1 0 0   255 0 0 255   -0.0444973 -8.11641
+       -1.968504 0.0590551 -1.77165353   -1 0 0   255 0 0 255   -0.0444973 6.17882729
+       -1.968504 -0.0590551 1.77165353   -1 0 0   255 0 0 255   1.04448891 -8.11641
+       1.968504 0.0590551 -1.77165353   1 0 0   255 0 0 255   1.04448891 6.17882729
+       1.968504 -0.0590551 1.77165353   1 0 0   255 0 0 255   -0.0444973 -8.11641
+       -1.968504 -0.0590551 -1.77165353   -1 0 0   255 0 0 255   1.04448891 6.17882729
+       -1.968504 -0.0590551 -1.77165353   -1 0 0   255 0 0 255   1.04448891 6.17882729
+       -1.968504 0.0590551 1.77165353   -1 0 0   255 0 0 255   -0.0444973 -8.11641
+       1.968504 0.0590551 -1.77165353   1 0 0   255 0 0 255   1.04448891 6.17882729
+       1.968504 -0.0590551 1.77165353   1 0 0   255 0 0 255   -0.0444973 -8.11641
+       1.968504 -0.0590551 -1.77165353   1 0 0   255 0 0 255   -0.0444973 6.17882729
+       1.968504 0.0590551 1.77165353   1 0 0   255 0 0 255   1.04448891 -8.11641
+      </Data2>
+     </VertexBuffer>
+     <IndexBuffer>
+      <Data>8 9 10 4 3 11 5 0 1 7 6 2</Data>
+     </IndexBuffer>
+    </Item>
+   </Geometries>
+  </Item>
+ </DrawableModelsHigh>
+ <Bounds type="Composite">
+  <BoxMin x="-1.968504" y="-0.0590551" z="-1.77165353" />
+  <BoxMax x="1.968504" y="0.0590551" z="1.77165353" />
+  <BoxCenter x="0" y="0" z="0" />
+  <SphereCenter x="0" y="0" z="0" />
+  <SphereRadius value="2.64901" />
+  <Margin value="0" />
+  <Volume value="1" />
+  <Inertia x="1" y="1" z="1" />
+  <MaterialIndex value="0" />
+  <MaterialColourIndex value="0" />
+  <ProceduralID value="0" />
+  <RoomID value="0" />
+  <PedDensity value="0" />
+  <UnkFlags value="0" />
+  <PolyFlags value="0" />
+  <UnkType value="1" />
+  <Children>
+   <Item type="GeometryBVH">
+    <BoxMin x="-1.968504" y="-0.0590551" z="-1.77165353" />
+    <BoxMax x="1.968504" y="0.0590551" z="1.77165353" />
+    <BoxCenter x="0" y="0" z="0" />
+    <SphereCenter x="0" y="0" z="0" />
+    <SphereRadius value="2.64901" />
+    <Margin value="0.005" />
+    <Volume value="1" />
+    <Inertia x="1" y="1" z="1" />
+    <MaterialIndex value="0" />
+    <MaterialColourIndex value="0" />
+    <ProceduralID value="0" />
+    <RoomID value="0" />
+    <PedDensity value="0" />
+    <UnkFlags value="0" />
+    <PolyFlags value="0" />
+    <UnkType value="1" />
+    <CompositeTransform>
+     1 0 0 0
+     0 1 0 0
+     0 0 1 0
+     0 0 0 1
+    </CompositeTransform>
+    <CompositeFlags1>MAP_WEAPON, MAP_DYNAMIC, MAP_ANIMAL, MAP_COVER, MAP_VEHICLE</CompositeFlags1>
+    <CompositeFlags2>UNKNOWN, MAP_WEAPON, MAP_DYNAMIC, MAP_ANIMAL, MAP_COVER, MAP_VEHICLE, VEHICLE_NOT_BVH, VEHICLE_BVH, VEHICLE_BOX, PED, RAGDOLL, ANIMAL, ANIMAL_RAGDOLL, OBJECT, OBJECT_ENV_CLOTH, PLANT, PROJECTILE, EXPLOSION, PICKUP, FOLIAGE, FORKLIFT_FORKS, TEST_WEAPON, TEST_CAMERA, TEST_AI, TEST_SCRIPT, TEST_VEHICLE_WHEEL, GLASS, MAP_RIVER, SMOKE, UNSMASHED, MAP_STAIRS, MAP_DEEP_SURFACE</CompositeFlags2>
+    <GeometryCenter x="0" y="0" z="0" />
+    <UnkFloat1 value="0" />
+    <UnkFloat2 value="0" />
+    <Materials>
+     <Item>
+      <Type value="1" />
+      <ProceduralID value="0" />
+      <RoomID value="0" />
+      <PedDensity value="0" />
+      <Flags>NONE</Flags>
+      <MaterialColourIndex value="0" />
+      <Unk value="0" />
+     </Item>
+    </Materials>
+    <Vertices>
+     1.968504, 0.0590551, -1.77165353
+     -1.968504, -0.0590551, -1.77165353
+     -1.968504, 0.0590551, -1.77165353
+     1.968504, -0.0590551, -1.77165353
+     1.968504, 0.0590551, -1.77165353
+     1.968504, -0.0590551, 1.77165353
+     1.968504, -0.0590551, -1.77165353
+     1.968504, 0.0590551, 1.77165353
+     1.968504, 0.0590551, -1.77165353
+     -1.968504, 0.0590551, 1.77165353
+     1.968504, 0.0590551, 1.77165353
+     -1.968504, 0.0590551, -1.77165353
+     -1.968504, 0.0590551, 1.77165353
+     -1.968504, 0.0590551, -1.77165353
+     -1.968504, -0.0590551, 1.77165353
+     1.968504, -0.0590551, 1.77165353
+     1.968504, -0.0590551, -1.77165353
+     1.968504, -0.0590551, 1.77165353
+     -1.968504, 0.0590551, 1.77165353
+     -1.968504, -0.0590551, 1.77165353
+     1.968504, 0.0590551, 1.77165353
+     1.968504, 0.0590551, -1.77165353
+     -1.968504, -0.0590551, -1.77165353
+     1.968504, 0.0590551, -1.77165353
+     1.968504, -0.0590551, 1.77165353
+     1.968504, 0.0590551, -1.77165353
+     -1.968504, 0.0590551, 1.77165353
+     -1.968504, -0.0590551, -1.77165353
+     -1.968504, -0.0590551, -1.77165353
+     -1.968504, 0.0590551, 1.77165353
+     -1.968504, -0.0590551, -1.77165353
+     -1.968504, -0.0590551, 1.77165353
+     -1.968504, -0.0590551, -1.77165353
+     1.968504, -0.0590551, 1.77165353
+     1.968504, -0.0590551, 1.77165353
+     -1.968504, 0.0590551, 1.77165353
+    </Vertices>
+    <VertexColours>
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+     0, 0, 0, 255
+    </VertexColours>
+    <Polygons>
+     <Triangle m="0" v1="27" v2="12" v3="13" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="29" v2="28" v3="14" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="0" v2="1" v3="2" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="22" v2="21" v3="3" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="33" v2="32" v3="16" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="30" v2="15" v3="31" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="8" v2="9" v3="10" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="26" v2="25" v3="11" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="17" v2="18" v3="19" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="35" v2="34" v3="20" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="24" v2="23" v3="7" f1="0" f2="0" f3="0" />
+     <Triangle m="0" v1="4" v2="5" v3="6" f1="0" f2="0" f3="0" />
+    </Polygons>
+   </Item>
+  </Children>
+ </Bounds>
+ <Lights />
+</Drawable>
