@@ -2,9 +2,6 @@
   <Name>New CodeWalker Project</Name>
   <Version value="1" />
   <YmapFilenames>
-    <Item>stream\fallet-fogueteiro-diratomapper.ymap</Item>
-    <Item>stream\rodo.ymap</Item>
-    <Item>stream\saoi15.ymap</Item>
     <Item>stream\sapo1.ymap</Item>
     <Item>stream\sapo10.ymap</Item>
     <Item>stream\sapo11.ymap</Item>
@@ -20,13 +17,6 @@
     <Item>stream\sapo7.ymap</Item>
     <Item>stream\sapo8.ymap</Item>
     <Item>stream\sapo9.ymap</Item>
-    <Item>..\mixcommunity_favela2\stream\apa_yacht_grp11_2.ymap</Item>
-    <Item>..\mixcommunity_favela2\stream\cs2_11_long_0.ymap</Item>
-    <Item>..\mixcommunity_favela2\stream\cs2_11_strm_2.ymap</Item>
-    <Item>..\mixcommunity_favela2\stream\hei_cs2_11.ymap</Item>
-    <Item>..\mixcommunity_favela2\stream\hei_cs2_11_long_1.ymap</Item>
-    <Item>..\mixcommunity_favela2\stream\hei_cs2_11_strm_2.ymap</Item>
-    <Item>..\mixcommunity_favela2\stream\racetrack01.ymap</Item>
   </YmapFilenames>
   <YtypFilenames>
     <Item>stream\favelas\5m_casa.ytyp</Item>
